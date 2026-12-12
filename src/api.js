@@ -141,4 +141,29 @@ export const api = {
     cache = null
     return clone(await ensureStatic())
   },
+
+  /**
+   * 本地服务端专用：把数据写回 db.json、提交并推送到远端（推送后 GitHub Actions 自动部署）
+   * 失败时抛出的 error 上带 result，里面有每一步的命令输出
+   */
+  publish: async (data) => {
+    const res = await fetch(`${BASE}/publish`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ data }),
+    })
+    const text = await res.text()
+    let payload = null
+    try {
+      payload = text ? JSON.parse(text) : null
+    } catch (err) {
+      payload = { ok: false, error: '服务端返回了非 JSON 内容，可能发布接口不可用' }
+    }
+    if (!res.ok || !payload?.ok) {
+      const error = new Error(payload?.error || `发布失败（${res.status}）`)
+      error.result = payload
+      throw error
+    }
+    return payload
+  },
 }

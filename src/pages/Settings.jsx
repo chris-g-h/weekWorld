@@ -2,11 +2,79 @@ import { useState } from 'react'
 import { api } from '../api.js'
 import { useDb } from '../store.jsx'
 
+function downloadJson(data) {
+  const text = JSON.stringify(data, null, 2)
+  const blob = new Blob([text], { type: 'application/json;charset=utf-8' })
+  const url = URL.createObjectURL(blob)
+  const link = document.createElement('a')
+  link.href = url
+  link.download = 'db.json'
+  document.body.appendChild(link)
+  link.click()
+  link.remove()
+  window.setTimeout(() => URL.revokeObjectURL(url), 2000)
+  return Math.round(text.length / 1024)
+}
+
 export default function Settings() {
   const { db, mode, refresh, loading } = useDb()
   const [exporting, setExporting] = useState(false)
+  const [publishing, setPublishing] = useState(false)
   const [resetting, setResetting] = useState(false)
   const [tip, setTip] = useState('')
+  const [logs, setLogs] = useState([])
+
+  const isServer = mode !== 'static'
+
+  function collect() {
+    return {
+      weapons: db.weapons,
+      diets: db.diets,
+      options: db.options,
+    }
+  }
+
+  async function exportJson() {
+    setExporting(true)
+    setTip('')
+    try {
+      // 先拉一次最新数据，避免页面数据比 db.json 旧
+      const data = await api.all()
+      const kb = downloadJson(data)
+      setTip(`已导出 db.json（${kb} KB）`)
+    } catch (err) {
+      setTip(`导出失败：${err.message || '未知错误'}`)
+    } finally {
+      setExporting(false)
+    }
+  }
+
+  async function publishAll() {
+    setPublishing(true)
+    setTip('')
+    setLogs([])
+    try {
+      const data = await api.all()
+      const kb = downloadJson(data)
+      const result = await api.publish(data)
+      setLogs(result.steps || [])
+      if (!result.changed) {
+        setTip(`已导出 db.json（${kb} KB），项目里的 db.json 没有变化，无需提交`)
+      } else {
+        const names = (result.pushed || []).filter((item) => item.ok).map((item) => item.name)
+        setTip(
+          `已导出并发布（${kb} KB）：db.json 已更新，提交并推送到 ${names.join('、') || '远端'}，GitHub Actions 会自动部署`
+        )
+      }
+      await refresh()
+    } catch (err) {
+      setLogs(err.result?.steps || [])
+      setTip(`发布失败：${err.message || '未知错误'}`)
+      await refresh()
+    } finally {
+      setPublishing(false)
+    }
+  }
 
   async function resetLocal() {
     setResetting(true)
@@ -19,34 +87,6 @@ export default function Settings() {
       setTip(`恢复失败：${err.message || '未知错误'}`)
     } finally {
       setResetting(false)
-    }
-  }
-
-  async function exportJson() {
-    setExporting(true)
-    setTip('')
-    try {
-      // 导出前先拉一次最新数据，避免页面数据比 db.json 旧
-      const data = await api.all()
-      const text = JSON.stringify(data, null, 2)
-      const blob = new Blob([text], { type: 'application/json;charset=utf-8' })
-      const url = URL.createObjectURL(blob)
-      const link = document.createElement('a')
-      link.href = url
-      link.download = 'db.json'
-      document.body.appendChild(link)
-      link.click()
-      link.remove()
-      window.setTimeout(() => URL.revokeObjectURL(url), 2000)
-      setTip(
-        mode === 'static'
-          ? `已导出 db.json（${Math.round(text.length / 1024)} KB），可以提交回仓库替换数据`
-          : `已导出 db.json（${Math.round(text.length / 1024)} KB），覆盖回项目目录即可更新数据`
-      )
-    } catch (err) {
-      setTip(`导出失败：${err.message || '未知错误'}`)
-    } finally {
-      setExporting(false)
     }
   }
 
@@ -79,10 +119,29 @@ export default function Settings() {
       <section className="panel">
         <div className="setting-row">
           <div className="setting-text">
-            <strong>导出 JSON</strong>
-            <p>把 db.json 里的全部数据（武器、饮食、下拉选项）打包成一个 JSON 文件下载到本地，可用于备份或迁移。</p>
+            <strong>导出并发布</strong>
+            <p>
+              下载 db.json → 覆盖本项目里的 db.json → 自动提交并推送到 GitHub / Gitee，推送后 GitHub Actions
+              会自动构建部署到 Pages。
+              {isServer ? '' : '（需要在本机 npm run dev 下使用，静态托管页面无法操作本地仓库）'}
+            </p>
           </div>
-          <button type="button" className="btn primary" onClick={exportJson} disabled={exporting}>
+          <button
+            type="button"
+            className="btn primary"
+            onClick={publishAll}
+            disabled={publishing || !isServer}
+            title={isServer ? '' : '请在本机运行 npm run dev 后使用'}
+          >
+            {publishing ? '发布中…' : '导出并发布'}
+          </button>
+        </div>
+        <div className="setting-row">
+          <div className="setting-text">
+            <strong>仅导出 JSON</strong>
+            <p>只下载 db.json 到本地做备份，不改动仓库。</p>
+          </div>
+          <button type="button" className="btn ghost" onClick={exportJson} disabled={exporting}>
             {exporting ? '导出中…' : '导出 JSON'}
           </button>
         </div>
@@ -119,6 +178,25 @@ export default function Settings() {
         ) : null}
         {tip ? <p className="setting-tip">{tip}</p> : null}
       </section>
+
+      {logs.length > 0 ? (
+        <section className="panel publish-log">
+          <div className="publish-log-head">
+            <strong>发布日志</strong>
+            <span className="muted">每次执行 git 命令的结果</span>
+          </div>
+          {logs.map((step, index) => (
+            <div className={`publish-step${step.ok ? '' : ' failed'}`} key={`${step.cmd}-${index}`}>
+              <div className="publish-cmd">
+                <span className={`dot ${step.ok ? 'ok' : 'fail'}`} />
+                <code>{step.cmd}</code>
+                <span className="muted">{(step.ms / 1000).toFixed(1)}s</span>
+              </div>
+              {step.output ? <pre>{step.output}</pre> : null}
+            </div>
+          ))}
+        </section>
+      ) : null}
     </>
   )
 }

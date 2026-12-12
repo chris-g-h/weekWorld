@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { publishDb } from './publish.mjs'
 
 /** 允许操作的数据集合 */
 const COLLECTIONS = new Set(['weapons', 'diets', 'options'])
@@ -104,6 +105,23 @@ export function createApiHandler(dbPath) {
       if (segs.length === 0 || (segs.length === 1 && segs[0] === 'db')) {
         if (method !== 'GET') return send(res, 405, { error: '不支持的方法' })
         return send(res, 200, readDb(dbPath))
+      }
+
+      // 发布：POST /api/publish  把数据写回 db.json → git commit → push
+      if (segs.length === 1 && segs[0] === 'publish') {
+        if (method !== 'POST') return send(res, 405, { error: '不支持的方法' })
+        const body = await readBody(req)
+        const data = body.data && typeof body.data === 'object' ? body.data : readDb(dbPath)
+        const result = await publishDb({
+          root: path.dirname(dbPath),
+          data: {
+            weapons: Array.isArray(data.weapons) ? data.weapons : [],
+            diets: Array.isArray(data.diets) ? data.diets : [],
+            options: Array.isArray(data.options) ? data.options : [],
+          },
+          write: writeDb,
+        })
+        return send(res, result.ok ? 200 : 500, result)
       }
 
       const [coll, id] = segs
