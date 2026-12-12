@@ -9,6 +9,12 @@ const STATIC_URL = `${import.meta.env.BASE_URL}db.json`
 let mode = 'unknown'
 let cache = null
 
+// 只在本地或 http 环境探测后端接口，纯静态托管（https + 非本地域名）直接走静态模式，避免多余的 404 请求
+const canProbeApi = () =>
+  typeof window !== 'undefined' &&
+  (window.location.protocol === 'http:' ||
+    ['localhost', '127.0.0.1'].includes(window.location.hostname))
+
 const clone = (value) => JSON.parse(JSON.stringify(value))
 
 function saveCache() {
@@ -61,7 +67,7 @@ export const api = {
   getMode: () => mode,
 
   all: async () => {
-    if (mode !== 'static') {
+    if (mode !== 'static' && canProbeApi()) {
       try {
         const data = await request('/db')
         mode = 'server'
@@ -69,6 +75,8 @@ export const api = {
       } catch (err) {
         mode = 'static'
       }
+    } else if (mode === 'unknown') {
+      mode = 'static'
     }
     return clone(await ensureStatic())
   },
