@@ -40,6 +40,22 @@ npm run serve   # http://127.0.0.1:5178/
 
 实现位置：`server/publish.mjs`（git 操作，自动读取 Windows 系统代理）、`server/api.mjs`（`POST /api/publish` 路由）。因为要操作本地仓库，这个按钮只在本地服务端模式下可用，Pages 上是禁用状态。
 
+## 用 Python 发布（不依赖浏览器）
+
+不想开网页时，双击 `发布.cmd` 或在项目目录执行：
+
+```bash
+python publish.py            # git add db.json → commit → push github/origin
+python publish.py --dry-run  # 只看有没有变化
+python publish.py --watch    # 监听 db.json，改完自动推送（默认 3 秒轮询）
+python publish.py --api      # 走 GitHub REST API 上传，需要 GITHUB_TOKEN 环境变量
+```
+
+- 默认走 git，复用本机已保存的 GitHub 凭据，会自动读取 Windows 系统代理
+- `--api` 适合没有装 git 的机器，`export GITHUB_TOKEN=xxx`（只需该仓库 Contents 读写权限）后即可上传
+- 脚本只用标准库，Python 3.8+ 即可运行
+- 局限和页面按钮一样：必须跑在持有凭据的那台机器上
+
 ## 四个菜单
 
 | 菜单 | 说明 |
