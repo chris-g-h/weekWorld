@@ -1,0 +1,83 @@
+# 七日世界 · 后台管理
+
+一个不用数据库的简易后台管理系统，前端 React + Vite，数据全部存在项目根目录的 `db.json` 里。
+
+## 启动
+
+双击 `启动.cmd`，或手动执行：
+
+```bash
+npm install     # 首次运行
+npm run dev     # 开发模式，默认 http://127.0.0.1:5178/
+```
+
+生产模式（构建后用 Node 起服务，接口与静态页面同一个进程）：
+
+```bash
+npm run build
+npm run serve   # http://127.0.0.1:5178/
+```
+
+## 四个菜单
+
+| 菜单 | 说明 |
+| --- | --- |
+| 武器资料 | 表格列：武器、枪支种类、枪支属性、食物1、食物2、饮品1、饮品2。右上角「新增」弹出七个下拉菜单的表单，其中食物1/食物2 共用同一份食物清单、饮品1/饮品2 共用同一份饮品清单；点击表格里的食物/饮品名称会跳到饮食资料并自动筛选；支持按种类/属性/食物/饮品筛选、搜索、编辑、删除 |
+| 饮食资料 | 食物、饮品两类明细数据（分类、名称、效果、稀缺材料），支持按分类和效果筛选、搜索、新增、编辑、删除 |
+| 下拉数据 | 维护上面所有下拉菜单的可选项，额外显示每个选项被多少条武器资料引用，删除有引用的选项会提示；支持勾选多条（含表头全选当前筛选结果）后批量删除 |
+| 系统设置 | 显示各表记录数，「导出 JSON」把整份数据下载为 `db.json`（可直接覆盖回项目目录），「刷新」重新从服务端读取数据 |
+
+## 数据结构（db.json）
+
+```json
+{
+  "options": [{ "id": "opt-w-1", "category": "weapon", "name": "大白鲨" }],
+  "weapons": [{ "id": "wpn-1", "weapon": "大白鲨", "weaponType": "手枪", "weaponAttr": "不稳定爆弹", "food1": "畸变带骨香肠", "food2": "", "drink1": "星尘能量饮料", "drink2": "" }],
+  "diets":   [{ "id": "diet-1", "category": "food", "name": "畸变带骨香肠", "effect": "BOSS伤害提高", "materials": "变异羊肚菌、牛奶", "note": "" }]
+}
+```
+
+- `category` 取值：`weapon`（武器）/ `weaponType`（枪支种类）/ `weaponAttr`（枪支属性）/ `food`（食物）/ `drink`（饮品）
+- `weapons` 里存的是选项名称（字符串），和 `options` 的 `name` 对应；`food1`、`food2` 都从 `food` 里选，`drink1`、`drink2` 都从 `drink` 里选
+
+## 批量导入
+
+- `node scripts/seed-weapons.mjs` 按脚本内的清单重建武器、枪支种类、枪支属性三类下拉选项和全部武器记录
+- `node scripts/seed-diets.mjs` 按脚本内的清单重建食物、饮品两类下拉选项和全部饮食资料
+
+两个脚本互不影响，改完清单重跑即可。
+
+## 接口
+
+| 方法 | 路径 | 说明 |
+| --- | --- | --- |
+| GET | `/api/db` | 读取整库 |
+| GET | `/api/:coll` | 读取集合（coll = weapons / diets / options） |
+| POST | `/api/:coll` | 新增，自动生成 id |
+| PUT | `/api/:coll/:id` | 修改 |
+| DELETE | `/api/:coll/:id` | 删除 |
+| POST | `/api/:coll/bulk-delete` | 批量删除，body：`{"ids":["id1","id2"]}` |
+
+写入采用「临时文件 + 重命名」，并对并发写做串行化，避免 `db.json` 被写坏。
+
+## 目录
+
+```
+admin/
+├─ db.json                  # 数据（直接编辑也生效，刷新页面即可）
+├─ index.html
+├─ vite.config.js           # 开发服务器 + /api 中间件
+├─ server.mjs               # 生产模式服务器（静态资源 + /api）
+├─ server/api.mjs           # 增删改查逻辑，dev 与 prod 共用
+├─ scripts/
+│  ├─ seed-weapons.mjs      # 批量导入武器数据
+│  └─ seed-diets.mjs        # 批量导入食物饮品数据
+└─ src/
+   ├─ App.jsx               # 侧边栏布局与路由
+   ├─ store.jsx             # 全局数据与增删改查封装
+   ├─ api.js                # 请求封装
+   ├─ constants.js          # 分类定义
+   ├─ styles.css
+   ├─ components/           # Modal、ConfirmDialog
+   └─ pages/                # Weapons、Diets、Options
+```

@@ -1,0 +1,22 @@
+{
+  "name": "qrsj-admin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "七日世界 · 后台管理系统（React + 本地 db.json）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "node server.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}

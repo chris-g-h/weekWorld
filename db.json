@@ -1,0 +1,655 @@
+{
+  "weapons": [
+    {
+      "id": "wpn-1",
+      "weapon": "大白鲨",
+      "weaponType": "手枪",
+      "weaponAttr": "不稳定爆弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-2",
+      "weapon": "临别礼",
+      "weaponType": "手枪",
+      "weaponAttr": "快枪手",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-3",
+      "weapon": "危险品",
+      "weaponType": "手枪",
+      "weaponAttr": "不稳定爆弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-4",
+      "weapon": "厄运宣告",
+      "weaponType": "霰弹枪",
+      "weaponAttr": "猎人标记",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-5",
+      "weapon": "金钱雨",
+      "weaponType": "霰弹枪",
+      "weaponAttr": "重装阵地",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-6",
+      "weapon": "腐蚀",
+      "weaponType": "霰弹枪",
+      "weaponAttr": "电涌",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-7",
+      "weapon": "焚灭之引",
+      "weaponType": "霰弹枪",
+      "weaponAttr": "灼烧",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-8",
+      "weapon": "外层空间",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "电涌",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-9",
+      "weapon": "暴怒之源",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "快枪手",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-10",
+      "weapon": "熊来了",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "弹射",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-11",
+      "weapon": "小白鲨",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "不稳定爆弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-12",
+      "weapon": "全息共振",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "猎人标记",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-13",
+      "weapon": "附加规则",
+      "weaponType": "冲锋枪",
+      "weaponAttr": "重装阵地",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-14",
+      "weapon": "凝望深渊",
+      "weaponType": "步枪",
+      "weaponAttr": "冰霜漩涡",
+      "food1": "银河千层",
+      "food2": "惊喜春卷",
+      "drink1": "星尘能量饮料",
+      "drink2": "奇思妙想饮"
+    },
+    {
+      "id": "wpn-15",
+      "weapon": "最后勇气",
+      "weaponType": "步枪",
+      "weaponAttr": "碎弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-16",
+      "weapon": "天外来客",
+      "weaponType": "步枪",
+      "weaponAttr": "冰霜漩涡",
+      "food1": "银河千层",
+      "food2": "惊喜春卷",
+      "drink1": "星尘能量饮料",
+      "drink2": "奇思妙想饮"
+    },
+    {
+      "id": "wpn-17",
+      "weapon": "静默归途",
+      "weaponType": "步枪",
+      "weaponAttr": "冰霜漩涡",
+      "food1": "银河千层",
+      "food2": "惊喜春卷",
+      "drink1": "星尘能量饮料",
+      "drink2": "奇思妙想饮"
+    },
+    {
+      "id": "wpn-18",
+      "weapon": "电子云",
+      "weaponType": "步枪",
+      "weaponAttr": "电涌",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-19",
+      "weapon": "绝响",
+      "weaponType": "狙击枪",
+      "weaponAttr": "碎弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-20",
+      "weapon": "正中靶心",
+      "weaponType": "狙击枪",
+      "weaponAttr": "猎人标记",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-21",
+      "weapon": "栗鸳",
+      "weaponType": "狙击枪",
+      "weaponAttr": "弹射",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-22",
+      "weapon": "寻路者",
+      "weaponType": "狙击枪",
+      "weaponAttr": "冰霜漩涡",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-23",
+      "weapon": "章鱼烤圈圈",
+      "weaponType": "狙击枪",
+      "weaponAttr": "灼烧",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-24",
+      "weapon": "食猎者",
+      "weaponType": "机枪",
+      "weaponAttr": "快枪手",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-25",
+      "weapon": "矛盾回忆",
+      "weaponType": "机枪",
+      "weaponAttr": "碎弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-26",
+      "weapon": "要爆炸",
+      "weaponType": "机枪",
+      "weaponAttr": "灼烧",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-27",
+      "weapon": "火树银花",
+      "weaponType": "机枪",
+      "weaponAttr": "不稳定爆弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-28",
+      "weapon": "临界脉冲",
+      "weaponType": "弓弩",
+      "weaponAttr": "电涌",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-29",
+      "weapon": "复合弩",
+      "weaponType": "弓弩",
+      "weaponAttr": "不稳定爆弹",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    },
+    {
+      "id": "wpn-30",
+      "weapon": "无处可逃",
+      "weaponType": "弓弩",
+      "weaponAttr": "弹射",
+      "food1": "",
+      "food2": "",
+      "drink1": "",
+      "drink2": ""
+    }
+  ],
+  "diets": [
+    {
+      "id": "diet-1",
+      "category": "food",
+      "name": "畸变带骨香肠",
+      "effect": "BOSS伤害提高",
+      "materials": "变异羊肚菌、牛奶",
+      "note": ""
+    },
+    {
+      "id": "diet-2",
+      "category": "food",
+      "name": "星辰炸肉",
+      "effect": "猎人标记状态伤害提高",
+      "materials": "变异胡椒、熊肉 ｜ 变异熊肉、牛奶、卷心菜",
+      "note": ""
+    },
+    {
+      "id": "diet-3",
+      "category": "food",
+      "name": "肉排罐头",
+      "effect": "碎弹伤害提高",
+      "materials": "变异黄瓜、熊肉 ｜ 变异熊肉",
+      "note": ""
+    },
+    {
+      "id": "diet-4",
+      "category": "food",
+      "name": "碎裂面包",
+      "effect": "枪械伤害提高",
+      "materials": "变异小麦、小麦、玉米油",
+      "note": ""
+    },
+    {
+      "id": "diet-5",
+      "category": "food",
+      "name": "惊喜春卷",
+      "effect": "随机元素伤害提高，低血翻倍",
+      "materials": "变异小麦、卷心菜、玉米油",
+      "note": ""
+    },
+    {
+      "id": "diet-6",
+      "category": "food",
+      "name": "银河千层",
+      "effect": "空中元素伤害提高",
+      "materials": "变异小麦、黄油",
+      "note": ""
+    },
+    {
+      "id": "diet-7",
+      "category": "drink",
+      "name": "星尘能量饮料",
+      "effect": "二段跳",
+      "materials": "藏红花、芦荟",
+      "note": ""
+    },
+    {
+      "id": "diet-8",
+      "category": "drink",
+      "name": "异想天开饮",
+      "effect": "枪械伤害提高",
+      "materials": "变异藏红花 ｜ 变异芦荟 ｜ 变异黄莲花、黄油、冰块",
+      "note": ""
+    },
+    {
+      "id": "diet-9",
+      "category": "drink",
+      "name": "奇思妙想饮",
+      "effect": "元素伤害提高",
+      "materials": "变异藏红花 ｜ 变异芦荟 ｜ 变异黄莲花、仙人掌 ｜ 雪茸、冰块",
+      "note": ""
+    }
+  ],
+  "options": [
+    {
+      "id": "opt-w-1",
+      "category": "weapon",
+      "name": "大白鲨"
+    },
+    {
+      "id": "opt-w-2",
+      "category": "weapon",
+      "name": "临别礼"
+    },
+    {
+      "id": "opt-w-3",
+      "category": "weapon",
+      "name": "危险品"
+    },
+    {
+      "id": "opt-w-4",
+      "category": "weapon",
+      "name": "厄运宣告"
+    },
+    {
+      "id": "opt-w-5",
+      "category": "weapon",
+      "name": "金钱雨"
+    },
+    {
+      "id": "opt-w-6",
+      "category": "weapon",
+      "name": "腐蚀"
+    },
+    {
+      "id": "opt-w-7",
+      "category": "weapon",
+      "name": "焚灭之引"
+    },
+    {
+      "id": "opt-w-8",
+      "category": "weapon",
+      "name": "外层空间"
+    },
+    {
+      "id": "opt-w-9",
+      "category": "weapon",
+      "name": "暴怒之源"
+    },
+    {
+      "id": "opt-w-10",
+      "category": "weapon",
+      "name": "熊来了"
+    },
+    {
+      "id": "opt-w-11",
+      "category": "weapon",
+      "name": "小白鲨"
+    },
+    {
+      "id": "opt-w-12",
+      "category": "weapon",
+      "name": "全息共振"
+    },
+    {
+      "id": "opt-w-13",
+      "category": "weapon",
+      "name": "附加规则"
+    },
+    {
+      "id": "opt-w-14",
+      "category": "weapon",
+      "name": "凝望深渊"
+    },
+    {
+      "id": "opt-w-15",
+      "category": "weapon",
+      "name": "最后勇气"
+    },
+    {
+      "id": "opt-w-16",
+      "category": "weapon",
+      "name": "天外来客"
+    },
+    {
+      "id": "opt-w-17",
+      "category": "weapon",
+      "name": "静默归途"
+    },
+    {
+      "id": "opt-w-18",
+      "category": "weapon",
+      "name": "电子云"
+    },
+    {
+      "id": "opt-w-19",
+      "category": "weapon",
+      "name": "绝响"
+    },
+    {
+      "id": "opt-w-20",
+      "category": "weapon",
+      "name": "正中靶心"
+    },
+    {
+      "id": "opt-w-21",
+      "category": "weapon",
+      "name": "栗鸳"
+    },
+    {
+      "id": "opt-w-22",
+      "category": "weapon",
+      "name": "寻路者"
+    },
+    {
+      "id": "opt-w-23",
+      "category": "weapon",
+      "name": "章鱼烤圈圈"
+    },
+    {
+      "id": "opt-w-24",
+      "category": "weapon",
+      "name": "食猎者"
+    },
+    {
+      "id": "opt-w-25",
+      "category": "weapon",
+      "name": "矛盾回忆"
+    },
+    {
+      "id": "opt-w-26",
+      "category": "weapon",
+      "name": "要爆炸"
+    },
+    {
+      "id": "opt-w-27",
+      "category": "weapon",
+      "name": "火树银花"
+    },
+    {
+      "id": "opt-w-28",
+      "category": "weapon",
+      "name": "临界脉冲"
+    },
+    {
+      "id": "opt-w-29",
+      "category": "weapon",
+      "name": "复合弩"
+    },
+    {
+      "id": "opt-w-30",
+      "category": "weapon",
+      "name": "无处可逃"
+    },
+    {
+      "id": "opt-wt-1",
+      "category": "weaponType",
+      "name": "手枪"
+    },
+    {
+      "id": "opt-wt-2",
+      "category": "weaponType",
+      "name": "霰弹枪"
+    },
+    {
+      "id": "opt-wt-3",
+      "category": "weaponType",
+      "name": "冲锋枪"
+    },
+    {
+      "id": "opt-wt-4",
+      "category": "weaponType",
+      "name": "步枪"
+    },
+    {
+      "id": "opt-wt-5",
+      "category": "weaponType",
+      "name": "狙击枪"
+    },
+    {
+      "id": "opt-wt-6",
+      "category": "weaponType",
+      "name": "机枪"
+    },
+    {
+      "id": "opt-wt-7",
+      "category": "weaponType",
+      "name": "弓弩"
+    },
+    {
+      "id": "opt-wa-1",
+      "category": "weaponAttr",
+      "name": "不稳定爆弹"
+    },
+    {
+      "id": "opt-wa-2",
+      "category": "weaponAttr",
+      "name": "快枪手"
+    },
+    {
+      "id": "opt-wa-3",
+      "category": "weaponAttr",
+      "name": "猎人标记"
+    },
+    {
+      "id": "opt-wa-4",
+      "category": "weaponAttr",
+      "name": "重装阵地"
+    },
+    {
+      "id": "opt-wa-5",
+      "category": "weaponAttr",
+      "name": "电涌"
+    },
+    {
+      "id": "opt-wa-6",
+      "category": "weaponAttr",
+      "name": "灼烧"
+    },
+    {
+      "id": "opt-wa-7",
+      "category": "weaponAttr",
+      "name": "弹射"
+    },
+    {
+      "id": "opt-wa-8",
+      "category": "weaponAttr",
+      "name": "冰霜漩涡"
+    },
+    {
+      "id": "opt-wa-9",
+      "category": "weaponAttr",
+      "name": "碎弹"
+    },
+    {
+      "id": "opt-f-1",
+      "category": "food",
+      "name": "畸变带骨香肠"
+    },
+    {
+      "id": "opt-f-2",
+      "category": "food",
+      "name": "星辰炸肉"
+    },
+    {
+      "id": "opt-f-3",
+      "category": "food",
+      "name": "肉排罐头"
+    },
+    {
+      "id": "opt-f-4",
+      "category": "food",
+      "name": "碎裂面包"
+    },
+    {
+      "id": "opt-f-5",
+      "category": "food",
+      "name": "惊喜春卷"
+    },
+    {
+      "id": "opt-f-6",
+      "category": "food",
+      "name": "银河千层"
+    },
+    {
+      "id": "opt-d-1",
+      "category": "drink",
+      "name": "星尘能量饮料"
+    },
+    {
+      "id": "opt-d-2",
+      "category": "drink",
+      "name": "异想天开饮"
+    },
+    {
+      "id": "opt-d-3",
+      "category": "drink",
+      "name": "奇思妙想饮"
+    }
+  ]
+}

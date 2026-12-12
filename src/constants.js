@@ -1,0 +1,44 @@
+/** 下拉数据的分类，也是饮食资料、下拉数据页的分类 */
+export const CATEGORIES = [
+  { key: 'weapon', label: '武器' },
+  { key: 'weaponType', label: '枪支种类' },
+  { key: 'weaponAttr', label: '枪支属性' },
+  { key: 'food', label: '食物' },
+  { key: 'drink', label: '饮品' },
+]
+
+/** 每个分类在武器资料里对应哪些字段（食物、饮品各有两栏，但共用同一份清单） */
+export const CATEGORY_SLOTS = {
+  weapon: ['weapon'],
+  weaponType: ['weaponType'],
+  weaponAttr: ['weaponAttr'],
+  food: ['food1', 'food2'],
+  drink: ['drink1', 'drink2'],
+}
+
+/** 武器资料表格的列定义：source 表示该列的下拉取自哪个分类 */
+export const WEAPON_COLUMNS = [
+  { key: 'weapon', label: '武器' },
+  { key: 'weaponType', label: '枪支种类' },
+  { key: 'weaponAttr', label: '枪支属性' },
+  { key: 'food1', label: '食物1', source: 'food', diet: true },
+  { key: 'food2', label: '食物2', source: 'food', diet: true },
+  { key: 'drink1', label: '饮品1', source: 'drink', diet: true },
+  { key: 'drink2', label: '饮品2', source: 'drink', diet: true },
+]
+
+/** 饮食资料只包含食物与饮品 */
+export const DIET_CATEGORIES = CATEGORIES.filter((item) => item.key === 'food' || item.key === 'drink')
+
+const LABELS = [
+  ...CATEGORIES,
+  ...WEAPON_COLUMNS.map((column) => ({ key: column.key, label: column.label })),
+]
+
+export function labelOf(key) {
+  return LABELS.find((item) => item.key === key)?.label || key
+}
+
+export function isDietCategory(key) {
+  return key === 'food' || key === 'drink'
+}
