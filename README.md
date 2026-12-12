@@ -18,6 +18,15 @@ npm run build
 npm run serve   # http://127.0.0.1:5178/
 ```
 
+## 在线访问（GitHub Pages）
+
+- 站点：https://chris-g-h.github.io/weekWorld/
+- 代码：Gitee `https://gitee.com/AkiYafei/week-world.git`、GitHub `https://github.com/chris-g-h/weekWorld.git` 双远程，`git push github main` / `git push origin main`
+- 推送 `main` 后由 `.github/workflows/deploy.yml` 自动构建并部署，约 1～2 分钟生效
+- Pages 上没有 Node 后端，页面自动进入**静态模式**：数据来自打包进去的 `db.json`，改动只存在浏览器 localStorage，可在「系统设置」里导出 `db.json` 提交回仓库来更新全员数据
+
+构建时 `prebuild` 会把 `db.json` 复制成 `public/db.json` 再打包，所以仓库里的数据改了，重新部署就会同步到线上。
+
 ## 四个菜单
 
 | 菜单 | 说明 |
