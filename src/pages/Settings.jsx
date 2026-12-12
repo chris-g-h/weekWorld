@@ -3,9 +3,24 @@ import { api } from '../api.js'
 import { useDb } from '../store.jsx'
 
 export default function Settings() {
-  const { db, refresh, loading } = useDb()
+  const { db, mode, refresh, loading } = useDb()
   const [exporting, setExporting] = useState(false)
+  const [resetting, setResetting] = useState(false)
   const [tip, setTip] = useState('')
+
+  async function resetLocal() {
+    setResetting(true)
+    setTip('')
+    try {
+      await api.resetLocal()
+      await refresh()
+      setTip('已恢复为仓库里的 db.json')
+    } catch (err) {
+      setTip(`恢复失败：${err.message || '未知错误'}`)
+    } finally {
+      setResetting(false)
+    }
+  }
 
   async function exportJson() {
     setExporting(true)
@@ -23,7 +38,11 @@ export default function Settings() {
       link.click()
       link.remove()
       window.setTimeout(() => URL.revokeObjectURL(url), 2000)
-      setTip(`已导出 db.json（${Math.round(text.length / 1024)} KB），覆盖回项目目录即可更新数据`)
+      setTip(
+        mode === 'static'
+          ? `已导出 db.json（${Math.round(text.length / 1024)} KB），可以提交回仓库替换数据`
+          : `已导出 db.json（${Math.round(text.length / 1024)} KB），覆盖回项目目录即可更新数据`
+      )
     } catch (err) {
       setTip(`导出失败：${err.message || '未知错误'}`)
     } finally {
@@ -40,6 +59,14 @@ export default function Settings() {
 
   return (
     <>
+      {mode === 'static' ? (
+        <div className="banner info">
+          <span>
+            静态模式（GitHub Pages）：没有 Node 后端，改动只保存在当前浏览器的 localStorage，换设备或清缓存会丢失，改完记得导出 db.json 提交回仓库。
+          </span>
+        </div>
+      ) : null}
+
       <div className="stat-grid">
         {stats.map((item) => (
           <div className="stat-card" key={item.label}>
@@ -71,10 +98,25 @@ export default function Settings() {
         <div className="setting-row">
           <div className="setting-text">
             <strong>数据来源</strong>
-            <p>所有改动实时写入项目根目录的 db.json，可直接用编辑器打开查看。</p>
+            <p>
+              {mode === 'static'
+                ? '静态模式下的数据来自仓库里的 db.json（构建时打包进页面），修改后的数据存在浏览器中。'
+                : '所有改动实时写入项目根目录的 db.json，可直接用编辑器打开查看。'}
+            </p>
           </div>
-          <code className="code-chip">admin/db.json</code>
+          <code className="code-chip">{mode === 'static' ? 'localStorage + db.json' : 'admin/db.json'}</code>
         </div>
+        {mode === 'static' ? (
+          <div className="setting-row">
+            <div className="setting-text">
+              <strong>恢复仓库数据</strong>
+              <p>清空本浏览器里的改动，重新读取随页面发布的 db.json。</p>
+            </div>
+            <button type="button" className="btn danger" onClick={resetLocal} disabled={resetting}>
+              {resetting ? '恢复中…' : '恢复'}
+            </button>
+          </div>
+        ) : null}
         {tip ? <p className="setting-tip">{tip}</p> : null}
       </section>
     </>

@@ -6,6 +6,8 @@ import { createApiHandler } from './server/api.mjs'
 const dbPath = path.resolve(process.cwd(), 'db.json')
 
 export default defineConfig({
+  // GitHub Pages 部署在 https://<user>.github.io/weekWorld/，构建时把资源路径改成子目录
+  base: process.env.GITHUB_PAGES ? '/weekWorld/' : '/',
   plugins: [
     react(),
     {

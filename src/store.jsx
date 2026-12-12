@@ -5,6 +5,7 @@ const DbContext = createContext(null)
 
 export function DbProvider({ children }) {
   const [db, setDb] = useState({ weapons: [], diets: [], options: [] })
+  const [mode, setMode] = useState('server')
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [notice, setNotice] = useState('')
@@ -24,6 +25,7 @@ export function DbProvider({ children }) {
         diets: data.diets || [],
         options: data.options || [],
       })
+      setMode(api.getMode())
       setError('')
     } catch (err) {
       setError(err.message || '数据加载失败')
@@ -58,6 +60,7 @@ export function DbProvider({ children }) {
   const value = useMemo(
     () => ({
       db,
+      mode,
       loading,
       error,
       notice,

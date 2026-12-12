@@ -6,7 +6,9 @@
   "description": "七日世界 · 后台管理系统（React + 本地 db.json）",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node scripts/sync-public-db.mjs",
     "build": "vite build",
+    "build:pages": "vite build",
     "preview": "vite preview",
     "serve": "node server.mjs"
   },

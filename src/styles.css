@@ -551,6 +551,13 @@ textarea.input {
   color: #c53a3a;
 }
 
+.banner.info {
+  background: #f2f6ff;
+  border: 1px solid #dbe5ff;
+  color: #3d55a5;
+  line-height: 1.7;
+}
+
 .banner-close {
   border: none;
   background: none;

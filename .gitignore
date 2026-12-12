@@ -3,6 +3,8 @@ node_modules/
 
 # 构建产物
 dist/
+# 构建时从 db.json 生成的静态副本
+public/db.json
 
 # 运行日志
 *.log
