@@ -299,6 +299,16 @@
       "food2": "碎裂面包",
       "drink1": "星尘能量饮料",
       "drink2": "异想天开饮"
+    },
+    {
+      "weaponAttr": "碎弹",
+      "food2": "",
+      "food1": "",
+      "drink1": "",
+      "weapon": "脚本测试枪",
+      "drink2": "",
+      "weaponType": "步枪",
+      "id": "mxkt0wvvnkbc2"
     }
   ],
   "diets": [
