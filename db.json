@@ -185,10 +185,10 @@
       "weapon": "绝响",
       "weaponType": "狙击枪",
       "weaponAttr": "碎弹",
-      "food1": "",
-      "food2": "",
-      "drink1": "",
-      "drink2": ""
+      "food1": "星辰炸肉",
+      "food2": "肉排罐头",
+      "drink1": "星尘能量饮料",
+      "drink2": "异想天开饮"
     },
     {
       "id": "wpn-20",
@@ -295,10 +295,10 @@
       "weapon": "无处可逃",
       "weaponType": "弓弩",
       "weaponAttr": "弹射",
-      "food1": "",
-      "food2": "",
-      "drink1": "",
-      "drink2": ""
+      "food1": "星辰炸肉",
+      "food2": "碎裂面包",
+      "drink1": "星尘能量饮料",
+      "drink2": "异想天开饮"
     }
   ],
   "diets": [
