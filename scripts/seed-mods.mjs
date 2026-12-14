@@ -132,7 +132,7 @@ const MODS = [
   ['面罩', '首次触电', '对不在电涌状态的敌人，电涌最终伤害 +30%', '巨楔·盖娅', '电涌流'],
   ['面罩', '麒麟雷鸣', '触发 20 次电涌后，下次命中召唤天雷造成 200% 超强感电离伤害', '巨楔·盖娅', '电涌核心'],
   ['面罩', '冰霜造物', '冰霜漩涡存在越久伤害越高，最高 +60%', '巨楔·贪欲', '冰霜流'],
-  ['面罩', '寒霜凋零', '冰霜漩涡内敌人越多伤害越高，最高 +60%', '巨楔·贪欲', '冰霜群怪'],
+  ['面罩', '寒潮凋零', '冰霜漩涡内敌人越多伤害越高，最高 +60%', '巨楔·贪欲', '冰霜群怪'],
   ['面罩', '全数通缉', '每次标记敌人攻击力 +5%，可叠 3 层持续 8 秒', '巨楔·黯梦', '标记流'],
   ['面罩', '全面通缉', '对标记敌人暴击率 +10%、暴击伤害 +25%', '巨楔·黯梦', '标记流'],
   ['面罩', '轻装大炮', '重装阵地不再提供霸体，但重装状态下攻击力 +12%', '巨楔·黯梦', '阵地流'],
@@ -294,7 +294,7 @@ const MASK_EXTRA_SUFFIX = {
   全数通缉: '猎人标记',
   全面通缉: '猎人标记',
   冰霜造物: '冰霜漩涡',
-  寒霜凋零: '冰霜漩涡',
+  寒潮凋零: '冰霜漩涡',
   炸裂弹片: '碎弹',
   定向击碎: '碎弹',
   一夫当关: '重装阵地',
@@ -321,7 +321,7 @@ const allowedSuffixes = (slot, name) => {
 }
 
 const mods = []
-MODS.forEach(([slot, name, effect, source, note], modIndex) => {
+MODS.forEach(([slot, name, effect, _source, note], modIndex) => {
   SUFFIXES.forEach((suffix, suffixIndex) => {
     const allowed = allowedSuffixes(slot, name)
     if (allowed && !allowed.includes(suffix)) return
@@ -332,7 +332,8 @@ MODS.forEach(([slot, name, effect, source, note], modIndex) => {
       suffix,
       effect,
       suffixRoll: SUFFIX_ROLLS[suffix] || '',
-      source,
+      // 获取来源统一留空，按需在页面上补
+      source: '',
       note,
     })
   })
