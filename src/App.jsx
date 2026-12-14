@@ -3,13 +3,15 @@ import { DbProvider, useDb } from './store.jsx'
 import Weapons from './pages/Weapons.jsx'
 import Diets from './pages/Diets.jsx'
 import Mods from './pages/Mods.jsx'
+import NeededMods from './pages/NeededMods.jsx'
 import Options from './pages/Options.jsx'
 import Settings from './pages/Settings.jsx'
 
 const NAV = [
   { to: '/weapons', label: '武器资料', desc: '维护武器与配餐搭配，点击食物/饮品可跳到饮食资料' },
   { to: '/diets', label: '饮食资料', desc: '维护食物1、食物2、饮品1、饮品2 的详细数据' },
-  { to: '/mods', label: '模组资料', desc: '按部位维护防具与武器模组，记录核心效果、后缀词条与获取来源' },
+  { to: '/mods', label: '模组资料', desc: '按部位维护模组本体，记录核心效果、后缀词条与获取来源' },
+  { to: '/needed', label: '所需模组', desc: '自选需要的模组与 1-18 级（18 级为闪光），保存到本机浏览器' },
   { to: '/options', label: '下拉数据', desc: '维护各表格下拉菜单的可选项' },
   { to: '/settings', label: '系统设置', desc: '导出数据备份，查看数据来源' },
 ]
@@ -66,6 +68,7 @@ function Shell() {
             <Route path="/weapons" element={<Weapons />} />
             <Route path="/diets" element={<Diets />} />
             <Route path="/mods" element={<Mods />} />
+            <Route path="/needed" element={<NeededMods />} />
             <Route path="/options" element={<Options />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="*" element={<Navigate to="/weapons" replace />} />
