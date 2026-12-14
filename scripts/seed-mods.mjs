@@ -131,16 +131,16 @@ const MODS = [
   ['面罩', '重度烧伤', '目标每层灼烧额外 +3% 超感伤害', '巨楔·贪欲', '灼烧流'],
   ['面罩', '首次触电', '对不在电涌状态的敌人，电涌最终伤害 +30%', '巨楔·盖娅', '电涌流'],
   ['面罩', '麒麟雷鸣', '触发 20 次电涌后，下次命中召唤天雷造成 200% 超强感电离伤害', '巨楔·盖娅', '电涌核心'],
-  ['面罩', '持续冰封', '冰霜漩涡存在越久伤害越高，最高 +60%', '巨楔·贪欲', '冰霜流'],
-  ['面罩', '一网打尽', '冰霜漩涡内敌人越多伤害越高，最高 +60%', '巨楔·贪欲', '冰霜群怪'],
+  ['面罩', '冰霜造物', '冰霜漩涡存在越久伤害越高，最高 +60%', '巨楔·贪欲', '冰霜流'],
+  ['面罩', '寒霜凋零', '冰霜漩涡内敌人越多伤害越高，最高 +60%', '巨楔·贪欲', '冰霜群怪'],
   ['面罩', '全数通缉', '每次标记敌人攻击力 +5%，可叠 3 层持续 8 秒', '巨楔·黯梦', '标记流'],
   ['面罩', '全面通缉', '对标记敌人暴击率 +10%、暴击伤害 +25%', '巨楔·黯梦', '标记流'],
   ['面罩', '轻装大炮', '重装阵地不再提供霸体，但重装状态下攻击力 +12%', '巨楔·黯梦', '阵地流'],
   ['面罩', '一夫当关', '重装阵地范围 -30%，重装状态下攻击力 +15%', '巨楔·黯梦', '阵地流'],
   ['面罩', '单独爆破', '爆弹只命中单个敌人时最终伤害 +25%', '巨楔·盖娅', '爆弹流'],
-  ['面罩', '延迟起爆', '爆炸前每被命中 5 次，最终伤害 +25%', '巨楔·盖娅', '爆弹流'],
+  ['面罩', '延时起爆', '爆炸前每被命中 5 次，最终伤害 +25%', '巨楔·盖娅', '爆弹流'],
   ['面罩', '唯快不破', '快枪手叠层上限 +5，每层额外 +1% 射速', '巨楔·黯梦', '快枪手'],
-  ['面罩', '精准快枪', '快枪手状态下弱点伤害 +30%', '巨楔·黯梦', '快枪手'],
+  ['面罩', '爆裂快枪', '快枪手状态下弱点伤害 +30%', '巨楔·黯梦', '快枪手'],
   ['面罩', '破势弹射', '弹射命中 50% 生命以上敌人时，弹射最终伤害 +50%', '巨楔·尖牙', '弹射流'],
   ['面罩', '精准弹射', '第 6 次弹射变为精准弹射，系数 +100% 且必定暴击', '巨楔·尖牙', '弹射核心'],
   ['面罩', '定向击碎', '碎弹弱点权重 +100%，碎弹弱点伤害 +25%', '巨楔·尖牙', '碎弹流'],
@@ -284,14 +284,47 @@ const GLOVES_SUFFIXES = [
   '共振异能',
 ]
 
+// 面罩：每个模组固定带 5 个通用后缀，再按模组追加 1 个专属后缀
+const MASK_BASE_SUFFIXES = ['生存', '异能', '暴烈', '精准', '通用']
+const MASK_EXTRA_SUFFIX = {
+  深度爆燃: '灼烧',
+  重度烧伤: '灼烧',
+  首次触电: '电涌',
+  麒麟雷鸣: '电涌',
+  全数通缉: '猎人标记',
+  全面通缉: '猎人标记',
+  冰霜造物: '冰霜漩涡',
+  寒霜凋零: '冰霜漩涡',
+  炸裂弹片: '碎弹',
+  定向击碎: '碎弹',
+  一夫当关: '重装阵地',
+  轻装大炮: '重装阵地',
+  破势弹射: '弹射',
+  精准弹射: '弹射',
+  爆裂快枪: '快枪手',
+  唯快不破: '快枪手',
+  单独爆破: '不稳定爆弹',
+  延时起爆: '不稳定爆弹',
+}
+
+const allowedSuffixes = (slot, name) => {
+  if (slot === '头盔') return HEADGEAR_SUFFIXES
+  if (slot === '上身') return TORSO_SUFFIXES
+  if (slot === '下身') return LOWER_SUFFIXES
+  if (slot === '鞋子') return SHOES_SUFFIXES
+  if (slot === '手套') return GLOVES_SUFFIXES
+  if (slot === '面罩') {
+    const extra = MASK_EXTRA_SUFFIX[name]
+    return extra ? [...MASK_BASE_SUFFIXES, extra] : MASK_BASE_SUFFIXES
+  }
+  return null
+}
+
 const mods = []
 MODS.forEach(([slot, name, effect, source, note], modIndex) => {
   SUFFIXES.forEach((suffix, suffixIndex) => {
-    if (slot === '头盔' && !HEADGEAR_SUFFIXES.includes(suffix)) return
-    if (slot === '上身' && !TORSO_SUFFIXES.includes(suffix)) return
-    if (slot === '下身' && !LOWER_SUFFIXES.includes(suffix)) return
-    if (slot === '鞋子' && !SHOES_SUFFIXES.includes(suffix)) return
-    if (slot === '手套' && !GLOVES_SUFFIXES.includes(suffix)) return
+    const allowed = allowedSuffixes(slot, name)
+    if (allowed && !allowed.includes(suffix)) return
     mods.push({
       id: `mod-${modIndex + 1}-${suffixIndex + 1}`,
       slot,
