@@ -447,7 +447,7 @@ textarea.input {
 
 /* 所需模组 */
 .table.needed-table {
-  min-width: 1040px;
+  min-width: 900px;
 }
 
 .needed-select {

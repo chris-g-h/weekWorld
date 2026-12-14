@@ -187,7 +187,7 @@ export default function NeededMods() {
             <tr>
               <th style={{ width: 60 }}>序号</th>
               <th style={{ width: 110 }}>部位</th>
-              <th>模组</th>
+              <th style={{ width: 145 }}>模组</th>
               <th style={{ width: 130 }}>后缀</th>
               <th style={{ width: 170 }}>等级</th>
               <th style={{ width: 130 }}>核心效果</th>
