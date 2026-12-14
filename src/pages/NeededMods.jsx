@@ -186,12 +186,12 @@ export default function NeededMods() {
           <thead>
             <tr>
               <th style={{ width: 60 }}>序号</th>
-              <th style={{ width: 110 }}>部位</th>
-              <th style={{ width: 145 }}>模组</th>
-              <th style={{ width: 130 }}>后缀</th>
-              <th style={{ width: 170 }}>等级</th>
-              <th style={{ width: 130 }}>核心效果</th>
-              <th className="col-actions">操作</th>
+              <th style={{ width: 58 }}>部位</th>
+              <th style={{ width: 72 }}>模组</th>
+              <th style={{ width: 74 }}>后缀</th>
+              <th style={{ width: 168 }}>等级</th>
+              <th className="col-flex">核心效果</th>
+              <th className="col-actions" style={{ width: 78 }}>操作</th>
             </tr>
           </thead>
           <tbody>
