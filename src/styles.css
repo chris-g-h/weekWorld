@@ -447,7 +447,7 @@ textarea.input {
 
 /* 所需模组 */
 .table.needed-table {
-  min-width: 640px;
+  min-width: 680px;
   table-layout: fixed;
 }
 
