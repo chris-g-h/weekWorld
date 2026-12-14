@@ -421,12 +421,33 @@ textarea.input {
 
 /* 模组资料的列较多，给效果列更多空间 */
 .table.mods-table {
-  min-width: 1460px;
+  min-width: 1560px;
 }
 
 .suffix-roll {
   font-size: 12.5px;
   color: #4f5a72;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pager-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pager-info {
+  font-size: 12.5px;
+  color: var(--muted);
+  min-width: 52px;
+  text-align: center;
 }
 
 .cell-note {

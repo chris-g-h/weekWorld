@@ -1,18 +1,28 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import ConfirmDialog from '../components/ConfirmDialog.jsx'
 import Modal from '../components/Modal.jsx'
 import { MOD_COLUMNS } from '../constants.js'
 import { useDb } from '../store.jsx'
 
-const EMPTY_FORM = { slot: '', name: '', suffix: '', effect: '', suffixRoll: '', source: '', note: '' }
+const EMPTY_FORM = {
+  slot: '',
+  name: '',
+  suffix: '',
+  effect: '',
+  suffixRoll: '',
+  source: '',
+  note: '',
+}
 
 const FILTER_DEFS = [
   { key: 'slot', label: '部位', all: '全部部位' },
   { key: 'suffix', label: '后缀', all: '全部后缀' },
 ]
 
+const PAGE_SIZES = [50, 100, 200]
+
 export default function Mods() {
-  const { db, optionsBy, createItem, updateItem, removeItem } = useDb()
+  const { db, optionsBy, createItem, updateItem, removeItem, removeMany } = useDb()
 
   const [keyword, setKeyword] = useState('')
   const [filters, setFilters] = useState({ slot: '', suffix: '' })
@@ -22,6 +32,14 @@ export default function Mods() {
   const [saving, setSaving] = useState(false)
   const [pendingDelete, setPendingDelete] = useState(null)
   const [deleting, setDeleting] = useState(false)
+
+  const [selected, setSelected] = useState(() => new Set())
+  const [pendingBulkDelete, setPendingBulkDelete] = useState(false)
+  const [bulkDeleting, setBulkDeleting] = useState(false)
+  const headCheckbox = useRef(null)
+
+  const [page, setPage] = useState(1)
+  const [pageSize, setPageSize] = useState(100)
 
   const hasFilter = Boolean(keyword.trim() || filters.slot || filters.suffix)
 
@@ -35,9 +53,76 @@ export default function Mods() {
     })
   }, [db.mods, keyword, filters])
 
+  const pageCount = Math.max(1, Math.ceil(rows.length / pageSize))
+  const currentPage = Math.min(page, pageCount)
+  const pageRows = useMemo(
+    () => rows.slice((currentPage - 1) * pageSize, currentPage * pageSize),
+    [rows, currentPage, pageSize]
+  )
+
+  const allSelected = rows.length > 0 && rows.every((row) => selected.has(row.id))
+  const someSelected = rows.some((row) => selected.has(row.id))
+
+  useEffect(() => {
+    if (headCheckbox.current) {
+      headCheckbox.current.indeterminate = someSelected && !allSelected
+    }
+  }, [someSelected, allSelected])
+
+  // 记录被删除后，把已失效的选中项清掉
+  useEffect(() => {
+    setSelected((prev) => {
+      if (prev.size === 0) return prev
+      const alive = new Set(db.mods.map((row) => row.id))
+      const next = new Set([...prev].filter((id) => alive.has(id)))
+      return next.size === prev.size ? prev : next
+    })
+  }, [db.mods])
+
+  function toggleRow(id) {
+    setSelected((prev) => {
+      const next = new Set(prev)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      return next
+    })
+  }
+
+  function togglePage() {
+    setSelected((prev) => {
+      const next = new Set(prev)
+      const pageIds = pageRows.map((row) => row.id)
+      const pageAllSelected = pageIds.length > 0 && pageIds.every((id) => next.has(id))
+      pageIds.forEach((id) => (pageAllSelected ? next.delete(id) : next.add(id)))
+      return next
+    })
+  }
+
+  function toggleAllFiltered() {
+    setSelected((prev) => {
+      const next = new Set(prev)
+      if (allSelected) rows.forEach((row) => next.delete(row.id))
+      else rows.forEach((row) => next.add(row.id))
+      return next
+    })
+  }
+
   function resetFilters() {
     setKeyword('')
     setFilters({ slot: '', suffix: '' })
+    setPage(1)
+  }
+
+  async function confirmBulkDelete() {
+    const ids = [...selected]
+    if (ids.length === 0) return
+    setBulkDeleting(true)
+    const ok = await removeMany('mods', ids)
+    setBulkDeleting(false)
+    if (ok) {
+      setSelected(new Set())
+      setPendingBulkDelete(false)
+    }
   }
 
   function openCreate() {
@@ -114,7 +199,10 @@ export default function Mods() {
             className="input search"
             placeholder="搜索模组名、效果或来源…"
             value={keyword}
-            onChange={(event) => setKeyword(event.target.value)}
+            onChange={(event) => {
+              setKeyword(event.target.value)
+              setPage(1)
+            }}
           />
           {FILTER_DEFS.map((item) => (
             <label className="filter-item" key={item.key}>
@@ -122,9 +210,10 @@ export default function Mods() {
               <select
                 className="input filter-select"
                 value={filters[item.key]}
-                onChange={(event) =>
+                onChange={(event) => {
                   setFilters((prev) => ({ ...prev, [item.key]: event.target.value }))
-                }
+                  setPage(1)
+                }}
               >
                 <option value="">{item.all}</option>
                 {optionsBy(item.key === 'slot' ? 'modSlot' : 'modSuffix').map((option) => (
@@ -148,67 +237,167 @@ export default function Mods() {
         </div>
       </div>
 
+      {selected.size > 0 ? (
+        <div className="bulk-bar">
+          <span>
+            已选中 <b>{selected.size}</b> 条
+            {allSelected ? '（当前筛选结果已全选）' : ''}
+          </span>
+          <div className="bulk-actions">
+            {rows.length > pageRows.length && !allSelected ? (
+              <button type="button" className="btn ghost btn-sm" onClick={toggleAllFiltered}>
+                全选筛选结果（{rows.length}）
+              </button>
+            ) : null}
+            <button type="button" className="btn ghost btn-sm" onClick={() => setSelected(new Set())}>
+              取消选择
+            </button>
+            <button
+              type="button"
+              className="btn danger btn-sm"
+              onClick={() => setPendingBulkDelete(true)}
+            >
+              批量删除
+            </button>
+          </div>
+        </div>
+      ) : null}
+
       <div className="table-wrap">
         <table className="table mods-table">
           <thead>
             <tr>
-              <th style={{ width: 96 }}>部位</th>
-              <th style={{ width: 170 }}>模组名称</th>
-              <th style={{ width: 140 }}>后缀</th>
+              <th className="col-check">
+                <input
+                  ref={headCheckbox}
+                  type="checkbox"
+                  checked={allSelected}
+                  onChange={toggleAllFiltered}
+                  disabled={rows.length === 0}
+                  aria-label="全选当前筛选结果"
+                />
+              </th>
+              <th style={{ width: 92 }}>部位</th>
+              <th style={{ width: 160 }}>模组名称</th>
+              <th style={{ width: 120 }}>后缀</th>
               <th>核心效果</th>
               <th style={{ width: 320 }}>后缀词条</th>
-              <th style={{ width: 160 }}>获取来源</th>
+              <th style={{ width: 170 }}>获取来源</th>
               <th style={{ width: 150 }}>备注</th>
               <th className="col-actions">操作</th>
             </tr>
           </thead>
           <tbody>
-            {rows.length === 0 ? (
+            {pageRows.length === 0 ? (
               <tr>
-                <td className="empty" colSpan={8}>
+                <td className="empty" colSpan={9}>
                   {db.mods.length === 0
                     ? '还没有模组资料，点击右上角「新增」开始录入。'
                     : '没有匹配的记录。'}
                 </td>
               </tr>
             ) : (
-              rows.map((row) => (
-                <tr key={row.id}>
-                  <td>
-                    <span className="badge modSlot">{row.slot}</span>
-                  </td>
-                  <td>
-                    <span className="cell-strong">{row.name}</span>
-                  </td>
-                  <td>{row.suffix || <span className="muted">—</span>}</td>
-                  <td className="cell-note">{row.effect || <span className="muted">—</span>}</td>
-                  <td className="cell-note suffix-roll">
-                    {row.suffixRoll || <span className="muted">—</span>}
-                  </td>
-                  <td>{row.source || <span className="muted">—</span>}</td>
-                  <td>{row.note || <span className="muted">—</span>}</td>
-                  <td className="col-actions">
-                    <button type="button" className="btn btn-sm ghost" onClick={() => openEdit(row)}>
-                      编辑
-                    </button>
-                    <button
-                      type="button"
-                      className="btn btn-sm danger"
-                      onClick={() => setPendingDelete(row)}
-                    >
-                      删除
-                    </button>
-                  </td>
-                </tr>
-              ))
+              pageRows.map((row) => {
+                const isSelected = selected.has(row.id)
+                return (
+                  <tr key={row.id} className={isSelected ? 'row-selected' : undefined}>
+                    <td className="col-check">
+                      <input
+                        type="checkbox"
+                        checked={isSelected}
+                        onChange={() => toggleRow(row.id)}
+                        aria-label={`选择 ${row.name} ${row.suffix}`}
+                      />
+                    </td>
+                    <td>
+                      <span className="badge modSlot">{row.slot}</span>
+                    </td>
+                    <td>
+                      <span className="cell-strong">{row.name}</span>
+                    </td>
+                    <td>
+                      <span className="badge modSuffix">{row.suffix}</span>
+                    </td>
+                    <td className="cell-note">{row.effect || <span className="muted">—</span>}</td>
+                    <td className="cell-note suffix-roll">
+                      {row.suffixRoll || <span className="muted">—</span>}
+                    </td>
+                    <td>{row.source || <span className="muted">—</span>}</td>
+                    <td>{row.note || <span className="muted">—</span>}</td>
+                    <td className="col-actions">
+                      <button
+                        type="button"
+                        className="btn btn-sm ghost"
+                        onClick={() => openEdit(row)}
+                      >
+                        编辑
+                      </button>
+                      <button
+                        type="button"
+                        className="btn btn-sm danger"
+                        onClick={() => setPendingDelete(row)}
+                      >
+                        删除
+                      </button>
+                    </td>
+                  </tr>
+                )
+              })
             )}
           </tbody>
         </table>
       </div>
 
-      <div className="table-foot">
-        共 {db.mods.length} 条记录
-        {hasFilter ? `，筛选出 ${rows.length} 条` : ''}
+      <div className="table-foot pager">
+        <span>
+          共 {db.mods.length} 条记录
+          {hasFilter ? `，筛选出 ${rows.length} 条` : ''}
+        </span>
+        <span className="pager-actions">
+          <select
+            className="input filter-select"
+            value={pageSize}
+            onChange={(event) => {
+              setPageSize(Number(event.target.value))
+              setPage(1)
+            }}
+          >
+            {PAGE_SIZES.map((size) => (
+              <option key={size} value={size}>
+                每页 {size} 条
+              </option>
+            ))}
+          </select>
+          <button
+            type="button"
+            className="btn ghost btn-sm"
+            onClick={() => setPage((prev) => Math.max(1, prev - 1))}
+            disabled={currentPage <= 1}
+          >
+            上一页
+          </button>
+          <span className="pager-info">
+            {currentPage} / {pageCount}
+          </span>
+          <button
+            type="button"
+            className="btn ghost btn-sm"
+            onClick={() => setPage((prev) => Math.min(pageCount, prev + 1))}
+            disabled={currentPage >= pageCount}
+          >
+            下一页
+          </button>
+          <button
+            type="button"
+            className="btn ghost btn-sm"
+            onClick={togglePage}
+            disabled={pageRows.length === 0}
+          >
+            {pageRows.length > 0 && pageRows.every((row) => selected.has(row.id))
+              ? '取消本页'
+              : '选中本页'}
+          </button>
+        </span>
       </div>
 
       <Modal
@@ -298,10 +487,10 @@ export default function Mods() {
             />
           </label>
           <label className="field">
-            <span className="field-label">词条建议</span>
+            <span className="field-label">备注</span>
             <input
               className="input"
-              placeholder="例如：电涌伤害 > 元素伤害 > 弹匣容量"
+              placeholder="例如：电涌流毕业向"
               value={form?.note ?? ''}
               onChange={(event) => setForm((prev) => ({ ...prev, note: event.target.value }))}
             />
@@ -312,10 +501,20 @@ export default function Mods() {
 
       <ConfirmDialog
         open={Boolean(pendingDelete)}
-        message={`确定删除「${pendingDelete?.name || ''}」这条模组资料吗？删除后不可恢复。`}
+        message={`确定删除「${pendingDelete?.name || ''}·${pendingDelete?.suffix || ''}」这条模组资料吗？删除后不可恢复。`}
         onCancel={() => (deleting ? null : setPendingDelete(null))}
         onConfirm={confirmDelete}
         busy={deleting}
+      />
+
+      <ConfirmDialog
+        open={pendingBulkDelete}
+        title="批量删除模组资料"
+        message={`确定删除选中的 ${selected.size} 条模组资料吗？删除后不可恢复。`}
+        confirmText={`删除 ${selected.size} 条`}
+        onCancel={() => (bulkDeleting ? null : setPendingBulkDelete(false))}
+        onConfirm={confirmBulkDelete}
+        busy={bulkDeleting}
       />
     </section>
   )
