@@ -10236,17 +10236,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-2",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-76-3",
@@ -10256,7 +10246,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-76-4",
@@ -10266,7 +10256,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-76-5",
@@ -10276,227 +10266,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-6",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-7",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-8",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-9",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-10",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-11",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-12",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-13",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-14",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-15",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-16",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-17",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-18",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-19",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-20",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-21",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-22",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-23",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-24",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-25",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-26",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-27",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-76-28",
@@ -10506,57 +10276,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-29",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-30",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-31",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-32",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-76-33",
-      "slot": "武器",
-      "name": "猎人守护",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-77-1",
@@ -14196,17 +13916,7 @@
       "effect": "猎人标记的增伤由 8% 提升到 16%",
       "suffixRoll": "",
       "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-2",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-88-3",
@@ -14216,7 +13926,7 @@
       "effect": "猎人标记的增伤由 8% 提升到 16%",
       "suffixRoll": "",
       "source": "",
-      "note": "副武器打标记"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-88-4",
@@ -14226,7 +13936,7 @@
       "effect": "猎人标记的增伤由 8% 提升到 16%",
       "suffixRoll": "",
       "source": "",
-      "note": "副武器打标记"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-88-5",
@@ -14236,227 +13946,7 @@
       "effect": "猎人标记的增伤由 8% 提升到 16%",
       "suffixRoll": "",
       "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-6",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "月兆",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-7",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "月兆异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-8",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "月守",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-9",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "月守异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-10",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "御空",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-11",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "御空异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-12",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "坠星",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-13",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "坠星异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-14",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "盈律",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-15",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "盈律异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-16",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "虚实",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-17",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "虚实异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-18",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "蛮荒",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-19",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "蛮荒异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-20",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "幻境",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-21",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "幻境异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-22",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "抗争",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-23",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "共振",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-24",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "共振异能",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-25",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "灼烧",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-26",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "电涌",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-27",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "冰霜漩涡",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-88-28",
@@ -14466,57 +13956,7 @@
       "effect": "猎人标记的增伤由 8% 提升到 16%",
       "suffixRoll": "",
       "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-29",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "重装阵地",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-30",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "不稳定爆弹",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-31",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "快枪手",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-32",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "弹射",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
-    },
-    {
-      "id": "mod-88-33",
-      "slot": "武器",
-      "name": "印记增幅",
-      "suffix": "碎弹",
-      "effect": "猎人标记的增伤由 8% 提升到 16%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "副武器打标记"
+      "note": "猎人标记模组"
     },
     {
       "id": "mod-wnew-1",
@@ -14652,6 +14092,276 @@
       "effect": "",
       "source": "",
       "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew2-1",
+      "slot": "武器",
+      "name": "恢复标记",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-2",
+      "slot": "武器",
+      "name": "恢复标记",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-3",
+      "slot": "武器",
+      "name": "恢复标记",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-4",
+      "slot": "武器",
+      "name": "恢复标记",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-5",
+      "slot": "武器",
+      "name": "恢复标记",
+      "suffix": "猎人标记",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-6",
+      "slot": "武器",
+      "name": "扩散标记",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-7",
+      "slot": "武器",
+      "name": "扩散标记",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-8",
+      "slot": "武器",
+      "name": "扩散标记",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-9",
+      "slot": "武器",
+      "name": "扩散标记",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-10",
+      "slot": "武器",
+      "name": "扩散标记",
+      "suffix": "猎人标记",
+      "effect": "",
+      "source": "",
+      "note": "猎人标记模组"
+    },
+    {
+      "id": "mod-wnew2-11",
+      "slot": "武器",
+      "name": "众志成城",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-12",
+      "slot": "武器",
+      "name": "众志成城",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-13",
+      "slot": "武器",
+      "name": "众志成城",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-14",
+      "slot": "武器",
+      "name": "众志成城",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-15",
+      "slot": "武器",
+      "name": "众志成城",
+      "suffix": "重装阵地",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-16",
+      "slot": "武器",
+      "name": "持久阵地",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-17",
+      "slot": "武器",
+      "name": "持久阵地",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-18",
+      "slot": "武器",
+      "name": "持久阵地",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-19",
+      "slot": "武器",
+      "name": "持久阵地",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-20",
+      "slot": "武器",
+      "name": "持久阵地",
+      "suffix": "重装阵地",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-21",
+      "slot": "武器",
+      "name": "便捷阵地",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-22",
+      "slot": "武器",
+      "name": "便捷阵地",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-23",
+      "slot": "武器",
+      "name": "便捷阵地",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-24",
+      "slot": "武器",
+      "name": "便捷阵地",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-25",
+      "slot": "武器",
+      "name": "便捷阵地",
+      "suffix": "重装阵地",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-26",
+      "slot": "武器",
+      "name": "最终阵地",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-27",
+      "slot": "武器",
+      "name": "最终阵地",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-28",
+      "slot": "武器",
+      "name": "最终阵地",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-29",
+      "slot": "武器",
+      "name": "最终阵地",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
+    },
+    {
+      "id": "mod-wnew2-30",
+      "slot": "武器",
+      "name": "最终阵地",
+      "suffix": "重装阵地",
+      "effect": "",
+      "source": "",
+      "note": "重装阵地模组"
     }
   ]
 }
