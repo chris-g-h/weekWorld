@@ -120,9 +120,11 @@ const MODS = [
   ['手套', '枪械强化', '枪械伤害 +15%', '收容井·西格玛', '物理枪'],
   ['手套', '异常强化', '异常伤害 +20%', '收容井·西格玛', '异常流'],
   ['手套', '弱点强化', '弱点伤害 +25%', '收容井·西格玛', '弱点流'],
-  ['手套', '爆伤强化', '暴击率 +10%、暴击伤害 +15%', '收容井·西格玛', '暴击流'],
+  ['手套', '暴伤强化', '暴击率 +10%、暴击伤害 +15%', '收容井·西格玛', '暴击流'],
   ['手套', '暴击强化', '暴击率 +15%', '收容井·西格玛', '暴击流'],
   ['手套', '炮台强化', '提升自身部署设施（炮台等）造成的伤害', '挑战海墟之主 / 灾厄之塔（消耗海洋之心）', '3.1.1（禁忌岛）新增'],
+
+  ['手套', '生命强化', '生命值上限 +12%', '各收容井 / 拟态商店', '任何部位都能装'],
 
   // ---------- 面罩 ----------
   ['面罩', '深度爆燃', '对处于灼烧状态的敌人暴击伤害 +40%', '巨楔·贪欲', '灼烧流'],
@@ -267,6 +269,21 @@ const SHOES_SUFFIXES = [
   '抗争',
 ]
 
+// 手套只保留这 11 种后缀
+const GLOVES_SUFFIXES = [
+  '生存',
+  '异能',
+  '暴烈',
+  '精准',
+  '通用',
+  '御空',
+  '御空异能',
+  '月守',
+  '月守异能',
+  '共振',
+  '共振异能',
+]
+
 const mods = []
 MODS.forEach(([slot, name, effect, source, note], modIndex) => {
   SUFFIXES.forEach((suffix, suffixIndex) => {
@@ -274,6 +291,7 @@ MODS.forEach(([slot, name, effect, source, note], modIndex) => {
     if (slot === '上身' && !TORSO_SUFFIXES.includes(suffix)) return
     if (slot === '下身' && !LOWER_SUFFIXES.includes(suffix)) return
     if (slot === '鞋子' && !SHOES_SUFFIXES.includes(suffix)) return
+    if (slot === '手套' && !GLOVES_SUFFIXES.includes(suffix)) return
     mods.push({
       id: `mod-${modIndex + 1}-${suffixIndex + 1}`,
       slot,
