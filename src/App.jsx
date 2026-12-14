@@ -10,7 +10,7 @@ import Settings from './pages/Settings.jsx'
 const NAV = [
   { to: '/weapons', label: '武器资料', desc: '维护武器与配餐搭配，点击食物/饮品可跳到饮食资料' },
   { to: '/diets', label: '饮食资料', desc: '维护食物1、食物2、饮品1、饮品2 的详细数据' },
-  { to: '/mods', label: '模组资料', desc: '按部位维护模组本体，记录核心效果、后缀词条与获取来源' },
+  { to: '/mods', label: '模组资料', desc: '按部位维护模组本体，记录核心效果、备注，支持按部位与后缀筛选' },
   { to: '/needed', label: '所需模组', desc: '自选需要的模组与 1-18 级（18 级为闪光），保存到本机浏览器' },
   { to: '/options', label: '下拉数据', desc: '维护各表格下拉菜单的可选项' },
   { to: '/settings', label: '系统设置', desc: '导出数据备份，查看数据来源' },

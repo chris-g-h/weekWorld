@@ -37,7 +37,6 @@ export const MOD_COLUMNS = [
   { key: 'name', label: '模组名称', width: 160 },
   { key: 'suffix', label: '后缀', source: 'modSuffix', width: 140 },
   { key: 'effect', label: '核心效果' },
-  { key: 'suffixRoll', label: '后缀词条', width: 320 },
   { key: 'source', label: '获取来源', width: 160 },
   { key: 'note', label: '备注', width: 150 },
 ]

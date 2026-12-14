@@ -9,7 +9,6 @@ const EMPTY_FORM = {
   name: '',
   suffix: '',
   effect: '',
-  suffixRoll: '',
   source: '',
   note: '',
 }
@@ -137,7 +136,6 @@ export default function Mods() {
       name: row.name || '',
       suffix: row.suffix || '',
       effect: row.effect || '',
-      suffixRoll: row.suffixRoll || '',
       source: row.source || '',
       note: row.note || '',
     })
@@ -169,7 +167,6 @@ export default function Mods() {
       name: form.name.trim(),
       suffix: form.suffix.trim(),
       effect: form.effect.trim(),
-      suffixRoll: form.suffixRoll.trim(),
       source: form.source.trim(),
       note: form.note.trim(),
     }
@@ -281,7 +278,6 @@ export default function Mods() {
               <th style={{ width: 160 }}>模组名称</th>
               <th style={{ width: 120 }}>后缀</th>
               <th>核心效果</th>
-              <th style={{ width: 320 }}>后缀词条</th>
               <th style={{ width: 170 }}>获取来源</th>
               <th style={{ width: 150 }}>备注</th>
               <th className="col-actions">操作</th>
@@ -290,7 +286,7 @@ export default function Mods() {
           <tbody>
             {pageRows.length === 0 ? (
               <tr>
-                <td className="empty" colSpan={9}>
+                <td className="empty" colSpan={8}>
                   {db.mods.length === 0
                     ? '还没有模组资料，点击右上角「新增」开始录入。'
                     : '没有匹配的记录。'}
@@ -319,9 +315,6 @@ export default function Mods() {
                       <span className="badge modSuffix">{row.suffix}</span>
                     </td>
                     <td className="cell-note">{row.effect || <span className="muted">—</span>}</td>
-                    <td className="cell-note suffix-roll">
-                      {row.suffixRoll || <span className="muted">—</span>}
-                    </td>
                     <td>{row.source || <span className="muted">—</span>}</td>
                     <td>{row.note || <span className="muted">—</span>}</td>
                     <td className="col-actions">
@@ -466,15 +459,6 @@ export default function Mods() {
               placeholder="例如：电涌异常持续时间-60%，电涌伤害+20%"
               value={form?.effect ?? ''}
               onChange={(event) => setForm((prev) => ({ ...prev, effect: event.target.value }))}
-            />
-          </label>
-          <label className="field">
-            <span className="field-label">后缀词条</span>
-            <textarea
-              className="input"
-              placeholder="4 条后缀属性，例如：枪械伤害 +6%（生命≥70% 额外 +6%）；暴击伤害 +15%；对所有怪物伤害 +7.5%；最大生命值 +2.4%"
-              value={form?.suffixRoll ?? ''}
-              onChange={(event) => setForm((prev) => ({ ...prev, suffixRoll: event.target.value }))}
             />
           </label>
           <label className="field">
