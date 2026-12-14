@@ -50,12 +50,16 @@ export default function Settings() {
       const kb = downloadJson(data)
       const result = await api.publish(data)
       setLogs(result.steps || [])
-      if (!result.changed) {
-        setTip(`已导出 db.json（${kb} KB），项目里的 db.json 没有变化，无需提交`)
-      } else {
-        const names = (result.pushed || []).filter((item) => item.ok).map((item) => item.name)
+      const pushedNames = (result.pushed || []).filter((item) => item.ok).map((item) => item.name)
+      if (!result.changed && pushedNames.length > 0) {
         setTip(
-          `已导出并发布（${kb} KB）：db.json 已更新，提交并推送到 ${names.join('、') || '远端'}，GitHub Actions 会自动部署`
+          `已导出 db.json（${kb} KB）。db.json 没有新改动，但本地有 ${result.ahead || 0} 个提交未推送，已一并推送到 ${pushedNames.join('、')}`
+        )
+      } else if (!result.changed) {
+        setTip(`已导出 db.json（${kb} KB），本地与远端一致，没有需要提交或推送的内容`)
+      } else {
+        setTip(
+          `已导出并发布（${kb} KB）：db.json 已更新，提交并推送到 ${pushedNames.join('、') || '远端'}，GitHub Actions 会自动部署`
         )
       }
       await refresh()
@@ -179,11 +183,14 @@ export default function Settings() {
             <span className="muted">每次执行 git 命令的结果</span>
           </div>
           {logs.map((step, index) => (
-            <div className={`publish-step${step.ok ? '' : ' failed'}`} key={`${step.cmd}-${index}`}>
+            <div
+              className={`publish-step${step.ok ? '' : ' failed'}${step.note ? ' note' : ''}`}
+              key={`${step.cmd}-${index}`}
+            >
               <div className="publish-cmd">
                 <span className={`dot ${step.ok ? 'ok' : 'fail'}`} />
-                <code>{step.cmd}</code>
-                <span className="muted">{(step.ms / 1000).toFixed(1)}s</span>
+                {step.note ? <span className="muted">{step.cmd.replace(/^#\s*/, '')}</span> : <code>{step.cmd}</code>}
+                {step.ms ? <span className="muted">{(step.ms / 1000).toFixed(1)}s</span> : null}
               </div>
               {step.output ? <pre>{step.output}</pre> : null}
             </div>

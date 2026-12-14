@@ -33,10 +33,12 @@ npm run serve   # http://127.0.0.1:5178/
 
 1. 下载 `db.json` 到本地备份
 2. `POST /api/publish`：把当前数据写回项目根目录的 `db.json`
-3. `git add db.json` → `git commit` → `git push github` / `git push origin`
+3. `git add db.json` → `git diff --cached` → `git remote` → `git commit` → `git rev-list` → `git push github` / `git push origin`
 4. 推送触发 GitHub Actions，自动重新部署 Pages（约 1～2 分钟）
 
-页面上会展开每一步的命令和执行结果，失败时能看到具体输出。数据没有变化时不会产生空提交。
+「发布日志」会把上面每条 git 命令、耗时和执行结果都列出来：没有改动时明确写「跳过 commit / push」；`LF will be replaced by CRLF` 这类自动换行提示会被过滤掉，不会看着像报错。
+
+如果 `db.json` 没有新改动，但本地还有没推送的提交，点发布会把它们一并推到 github / origin，日志里会注明推了几个提交。
 
 实现位置：`server/publish.mjs`（git 操作，自动读取 Windows 系统代理）、`server/api.mjs`（`POST /api/publish` 路由）。因为要操作本地仓库，这个按钮只在本地服务端模式下可用，Pages 上是禁用状态。
 

@@ -881,6 +881,15 @@ textarea.input {
   color: #c53a3a;
 }
 
+/* 跳过步骤的说明行，不显示时间、不加底色 */
+.publish-step.note {
+  padding-bottom: 8px;
+}
+
+.publish-step.note .dot {
+  background: #b9c3d6;
+}
+
 /* ---------- 轻提示 ---------- */
 .toast {
   position: fixed;
