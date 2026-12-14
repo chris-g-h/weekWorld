@@ -172,6 +172,10 @@ const MODS = [
   ['武器', '持久阵地', '', '', '重装阵地模组'],
   ['武器', '便捷阵地', '', '', '重装阵地模组'],
   ['武器', '最终阵地', '', '', '重装阵地模组'],
+  ['武器', '爆弹充能', '', '', '不稳定爆弹模组'],
+  ['武器', '爆炸艺术', '', '', '不稳定爆弹模组'],
+  ['武器', '爆弹战利品', '', '', '不稳定爆弹模组'],
+  ['武器', '重击爆弹', '', '', '不稳定爆弹模组'],
   ['武器', '弱点标记', '', '', '具体数值待补'],
   ['武器', '暴击标记', '', '', '具体数值待补'],
   ['武器', '双面枪手', '', '', '具体数值待补'],
@@ -318,6 +322,7 @@ const MASK_EXTRA_SUFFIX = {
 // 4 个通用后缀 + 1 个专属后缀，其余武器模组仍保留全部 33 种后缀。
 const WEAPON_BASE_ENERGY = ['生存', '异能', '暴烈', '通用']
 const WEAPON_BASE_PRECISE = ['生存', '精准', '暴烈', '通用']
+const WEAPON_BASE_FIVE = ['生存', '异能', '暴烈', '通用', '精准']
 const WEAPON_RULES = {
   火焰共鸣: { base: WEAPON_BASE_ENERGY, extra: '灼烧' },
   烈火燎原: { base: WEAPON_BASE_ENERGY, extra: '灼烧' },
@@ -339,6 +344,10 @@ const WEAPON_RULES = {
   持久阵地: { base: WEAPON_BASE_PRECISE, extra: '重装阵地' },
   便捷阵地: { base: WEAPON_BASE_PRECISE, extra: '重装阵地' },
   最终阵地: { base: WEAPON_BASE_PRECISE, extra: '重装阵地' },
+  爆弹充能: { base: WEAPON_BASE_FIVE, extra: '不稳定爆弹' },
+  爆炸艺术: { base: WEAPON_BASE_FIVE, extra: '不稳定爆弹' },
+  爆弹战利品: { base: WEAPON_BASE_FIVE, extra: '不稳定爆弹' },
+  重击爆弹: { base: WEAPON_BASE_FIVE, extra: '不稳定爆弹' },
 }
 
 const allowedSuffixes = (slot, name) => {
