@@ -11276,17 +11276,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-2",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "快枪手模组"
     },
     {
       "id": "mod-80-3",
@@ -11296,7 +11286,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "快枪手模组"
     },
     {
       "id": "mod-80-4",
@@ -11306,7 +11296,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "快枪手模组"
     },
     {
       "id": "mod-80-5",
@@ -11316,257 +11306,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-6",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-7",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-8",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-9",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-10",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-11",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-12",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-13",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-14",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-15",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-16",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-17",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-18",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-19",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-20",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-21",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-22",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-23",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-24",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-25",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-26",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-27",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-28",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-29",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-30",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "快枪手模组"
     },
     {
       "id": "mod-80-31",
@@ -11576,27 +11316,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-32",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-80-33",
-      "slot": "武器",
-      "name": "精准枪手",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "快枪手模组"
     },
     {
       "id": "mod-81-1",
@@ -12596,17 +12316,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-2",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "弹射模组"
     },
     {
       "id": "mod-84-3",
@@ -12616,7 +12326,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "弹射模组"
     },
     {
       "id": "mod-84-4",
@@ -12626,7 +12336,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "弹射模组"
     },
     {
       "id": "mod-84-5",
@@ -12636,267 +12346,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-6",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-7",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-8",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-9",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-10",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-11",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-12",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-13",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-14",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-15",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-16",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-17",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-18",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-19",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-20",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-21",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-22",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-23",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-24",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-25",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-26",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-27",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-28",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-29",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-30",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-31",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "弹射模组"
     },
     {
       "id": "mod-84-32",
@@ -12906,17 +12356,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-84-33",
-      "slot": "武器",
-      "name": "多重弹射",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "弹射模组"
     },
     {
       "id": "mod-85-1",
@@ -12926,17 +12366,7 @@
       "effect": "提升弹射伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-2",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
+      "note": "弹射模组"
     },
     {
       "id": "mod-85-3",
@@ -12946,7 +12376,7 @@
       "effect": "提升弹射伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "弹射过渡"
+      "note": "弹射模组"
     },
     {
       "id": "mod-85-4",
@@ -12956,7 +12386,7 @@
       "effect": "提升弹射伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "弹射过渡"
+      "note": "弹射模组"
     },
     {
       "id": "mod-85-5",
@@ -12966,267 +12396,7 @@
       "effect": "提升弹射伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-6",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "月兆",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-7",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "月兆异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-8",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "月守",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-9",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "月守异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-10",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "御空",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-11",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "御空异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-12",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "坠星",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-13",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "坠星异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-14",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "盈律",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-15",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "盈律异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-16",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "虚实",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-17",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "虚实异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-18",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "蛮荒",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-19",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "蛮荒异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-20",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "幻境",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-21",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "幻境异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-22",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "抗争",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-23",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "共振",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-24",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "共振异能",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-25",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "灼烧",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-26",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "电涌",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-27",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "冰霜漩涡",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-28",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "猎人标记",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-29",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "重装阵地",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-30",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "不稳定爆弹",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-31",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "快枪手",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
+      "note": "弹射模组"
     },
     {
       "id": "mod-85-32",
@@ -13236,17 +12406,7 @@
       "effect": "提升弹射伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "弹射过渡"
-    },
-    {
-      "id": "mod-85-33",
-      "slot": "武器",
-      "name": "高频弹射",
-      "suffix": "碎弹",
-      "effect": "提升弹射伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "弹射过渡"
+      "note": "弹射模组"
     },
     {
       "id": "mod-86-1",
@@ -13586,17 +12746,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-2",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "碎弹模组"
     },
     {
       "id": "mod-87-3",
@@ -13606,7 +12756,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "碎弹模组"
     },
     {
       "id": "mod-87-4",
@@ -13616,7 +12766,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "碎弹模组"
     },
     {
       "id": "mod-87-5",
@@ -13626,277 +12776,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-6",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-7",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-8",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-9",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-10",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-11",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-12",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-13",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-14",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-15",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-16",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-17",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-18",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-19",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-20",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-21",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-22",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-23",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-24",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-25",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-26",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-27",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-28",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-29",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-30",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-31",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-87-32",
-      "slot": "武器",
-      "name": "爆裂弹头",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "碎弹模组"
     },
     {
       "id": "mod-87-33",
@@ -13906,7 +12786,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "碎弹模组"
     },
     {
       "id": "mod-88-1",
@@ -14578,6 +13458,366 @@
       "effect": "",
       "source": "",
       "note": "不稳定爆弹模组"
+    },
+    {
+      "id": "mod-wnew4-1",
+      "slot": "武器",
+      "name": "多重快枪",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-2",
+      "slot": "武器",
+      "name": "多重快枪",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-3",
+      "slot": "武器",
+      "name": "多重快枪",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-4",
+      "slot": "武器",
+      "name": "多重快枪",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-5",
+      "slot": "武器",
+      "name": "多重快枪",
+      "suffix": "快枪手",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-6",
+      "slot": "武器",
+      "name": "持续快枪",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-7",
+      "slot": "武器",
+      "name": "持续快枪",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-8",
+      "slot": "武器",
+      "name": "持续快枪",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-9",
+      "slot": "武器",
+      "name": "持续快枪",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-10",
+      "slot": "武器",
+      "name": "持续快枪",
+      "suffix": "快枪手",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-11",
+      "slot": "武器",
+      "name": "西部牛仔",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-12",
+      "slot": "武器",
+      "name": "西部牛仔",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-13",
+      "slot": "武器",
+      "name": "西部牛仔",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-14",
+      "slot": "武器",
+      "name": "西部牛仔",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-15",
+      "slot": "武器",
+      "name": "西部牛仔",
+      "suffix": "快枪手",
+      "effect": "",
+      "source": "",
+      "note": "快枪手模组"
+    },
+    {
+      "id": "mod-wnew4-16",
+      "slot": "武器",
+      "name": "高能弹射",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-17",
+      "slot": "武器",
+      "name": "高能弹射",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-18",
+      "slot": "武器",
+      "name": "高能弹射",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-19",
+      "slot": "武器",
+      "name": "高能弹射",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-20",
+      "slot": "武器",
+      "name": "高能弹射",
+      "suffix": "弹射",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-21",
+      "slot": "武器",
+      "name": "连环弹射",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-22",
+      "slot": "武器",
+      "name": "连环弹射",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-23",
+      "slot": "武器",
+      "name": "连环弹射",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-24",
+      "slot": "武器",
+      "name": "连环弹射",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-25",
+      "slot": "武器",
+      "name": "连环弹射",
+      "suffix": "弹射",
+      "effect": "",
+      "source": "",
+      "note": "弹射模组"
+    },
+    {
+      "id": "mod-wnew4-26",
+      "slot": "武器",
+      "name": "全数击碎",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-27",
+      "slot": "武器",
+      "name": "全数击碎",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-28",
+      "slot": "武器",
+      "name": "全数击碎",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-29",
+      "slot": "武器",
+      "name": "全数击碎",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-30",
+      "slot": "武器",
+      "name": "全数击碎",
+      "suffix": "碎弹",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-31",
+      "slot": "武器",
+      "name": "碎弹战利品",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-32",
+      "slot": "武器",
+      "name": "碎弹战利品",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-33",
+      "slot": "武器",
+      "name": "碎弹战利品",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-34",
+      "slot": "武器",
+      "name": "碎弹战利品",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-35",
+      "slot": "武器",
+      "name": "碎弹战利品",
+      "suffix": "碎弹",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-36",
+      "slot": "武器",
+      "name": "破盾弹头",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-37",
+      "slot": "武器",
+      "name": "破盾弹头",
+      "suffix": "精准",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-38",
+      "slot": "武器",
+      "name": "破盾弹头",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-39",
+      "slot": "武器",
+      "name": "破盾弹头",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
+    },
+    {
+      "id": "mod-wnew4-40",
+      "slot": "武器",
+      "name": "破盾弹头",
+      "suffix": "碎弹",
+      "effect": "",
+      "source": "",
+      "note": "碎弹模组"
     }
   ]
 }
