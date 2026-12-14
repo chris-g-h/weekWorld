@@ -41,6 +41,19 @@ export const MOD_COLUMNS = [
   { key: 'note', label: '备注', width: 150 },
 ]
 
+/** 武器模组的关键词（伤害属性），部位选「武器」时用来筛核心效果 */
+export const MOD_KEYWORDS = [
+  '灼烧',
+  '电涌',
+  '冰霜漩涡',
+  '猎人标记',
+  '重装阵地',
+  '不稳定爆弹',
+  '快枪手',
+  '弹射',
+  '碎弹',
+]
+
 /** 饮食资料只包含食物与饮品 */
 export const DIET_CATEGORIES = CATEGORIES.filter((item) => item.key === 'food' || item.key === 'drink')
 

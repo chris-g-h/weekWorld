@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import ConfirmDialog from '../components/ConfirmDialog.jsx'
 import Modal from '../components/Modal.jsx'
-import { MOD_COLUMNS } from '../constants.js'
+import { MOD_COLUMNS, MOD_KEYWORDS } from '../constants.js'
 import { useDb } from '../store.jsx'
 
 const EMPTY_FORM = {
@@ -25,6 +25,7 @@ export default function Mods() {
 
   const [keyword, setKeyword] = useState('')
   const [filters, setFilters] = useState({ slot: '', suffix: '' })
+  const [tag, setTag] = useState('')
   const [form, setForm] = useState(null)
   const [editingId, setEditingId] = useState(null)
   const [formError, setFormError] = useState('')
@@ -40,17 +41,22 @@ export default function Mods() {
   const [page, setPage] = useState(1)
   const [pageSize, setPageSize] = useState(100)
 
-  const hasFilter = Boolean(keyword.trim() || filters.slot || filters.suffix)
+  const isWeaponSlot = filters.slot === '武器'
+  const hasFilter = Boolean(keyword.trim() || filters.slot || filters.suffix || (isWeaponSlot && tag))
 
   const rows = useMemo(() => {
     const kw = keyword.trim().toLowerCase()
     return db.mods.filter((row) => {
       if (filters.slot && row.slot !== filters.slot) return false
       if (filters.suffix && row.suffix !== filters.suffix) return false
+      if (filters.slot === '武器' && tag) {
+        const text = `${row.name || ''}${row.effect || ''}${row.note || ''}`
+        if (!text.includes(tag)) return false
+      }
       if (!kw) return true
       return MOD_COLUMNS.some((col) => String(row[col.key] || '').toLowerCase().includes(kw))
     })
-  }, [db.mods, keyword, filters])
+  }, [db.mods, keyword, filters, tag])
 
   const pageCount = Math.max(1, Math.ceil(rows.length / pageSize))
   const currentPage = Math.min(page, pageCount)
@@ -109,6 +115,7 @@ export default function Mods() {
   function resetFilters() {
     setKeyword('')
     setFilters({ slot: '', suffix: '' })
+    setTag('')
     setPage(1)
   }
 
@@ -208,7 +215,9 @@ export default function Mods() {
                 className="input filter-select"
                 value={filters[item.key]}
                 onChange={(event) => {
-                  setFilters((prev) => ({ ...prev, [item.key]: event.target.value }))
+                  const value = event.target.value
+                  setFilters((prev) => ({ ...prev, [item.key]: value }))
+                  if (item.key === 'slot' && value !== '武器') setTag('')
                   setPage(1)
                 }}
               >
@@ -221,6 +230,26 @@ export default function Mods() {
               </select>
             </label>
           ))}
+          {isWeaponSlot ? (
+            <label className="filter-item">
+              <span>关键词</span>
+              <select
+                className="input filter-select"
+                value={tag}
+                onChange={(event) => {
+                  setTag(event.target.value)
+                  setPage(1)
+                }}
+              >
+                <option value="">全部关键词</option>
+                {MOD_KEYWORDS.map((item) => (
+                  <option key={item} value={item}>
+                    {item}
+                  </option>
+                ))}
+              </select>
+            </label>
+          ) : null}
           {hasFilter ? (
             <button type="button" className="btn ghost btn-sm" onClick={resetFilters}>
               重置
