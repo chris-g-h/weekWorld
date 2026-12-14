@@ -112,6 +112,8 @@ const MODS = [
   ['鞋子', '战场收割', '累计击败 2 人后从备弹装满弹匣', '收容井·斐', '续航'],
   ['鞋子', '掩护备战', '4 秒未受伤时近战 / 枪械 / 异常伤害 +20% 持续 30 秒', '收容井·斐', '站桩输出'],
 
+  ['鞋子', '逆境战意', '枪械、异常伤害 +10%。每消耗 5% 最大生命值额外 +5%，持续 5 秒，最高 3 层', '', ''],
+  ['鞋子', '竭力之威', '枪械、异常伤害 +10%。耐力降低后获得额外加成，最高额外 +20%', '', ''],
   // ---------- 手套 ----------
   ['手套', '元素强化', '元素伤害（炽能 / 寒霜 / 电离 / 爆炸）+18%', '收容井·西格玛', '元素流'],
   ['手套', '近战强化', '近战伤害 +20%', '收容井·西格玛', '近战'],
@@ -247,12 +249,31 @@ const LOWER_SUFFIXES = [
   '共振异能',
 ]
 
+// 鞋子只保留这 14 种后缀
+const SHOES_SUFFIXES = [
+  '生存',
+  '异能',
+  '暴烈',
+  '精准',
+  '通用',
+  '坠星',
+  '坠星异能',
+  '虚实',
+  '虚实异能',
+  '蛮荒',
+  '蛮荒异能',
+  '幻境',
+  '幻境异能',
+  '抗争',
+]
+
 const mods = []
 MODS.forEach(([slot, name, effect, source, note], modIndex) => {
   SUFFIXES.forEach((suffix, suffixIndex) => {
     if (slot === '头盔' && !HEADGEAR_SUFFIXES.includes(suffix)) return
     if (slot === '上身' && !TORSO_SUFFIXES.includes(suffix)) return
     if (slot === '下身' && !LOWER_SUFFIXES.includes(suffix)) return
+    if (slot === '鞋子' && !SHOES_SUFFIXES.includes(suffix)) return
     mods.push({
       id: `mod-${modIndex + 1}-${suffixIndex + 1}`,
       slot,
