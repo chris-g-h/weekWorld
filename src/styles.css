@@ -421,7 +421,12 @@ textarea.input {
 
 /* 模组资料的列较多，给效果列更多空间 */
 .table.mods-table {
-  min-width: 1080px;
+  min-width: 1460px;
+}
+
+.suffix-roll {
+  font-size: 12.5px;
+  color: #4f5a72;
 }
 
 .cell-note {

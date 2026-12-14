@@ -34,11 +34,12 @@ export const WEAPON_COLUMNS = [
 /** 模组资料表格的列定义 */
 export const MOD_COLUMNS = [
   { key: 'slot', label: '部位', source: 'modSlot', width: 96 },
-  { key: 'name', label: '模组名称', width: 140 },
-  { key: 'suffix', label: '后缀', source: 'modSuffix', width: 130 },
+  { key: 'name', label: '模组名称', width: 160 },
+  { key: 'suffix', label: '后缀', source: 'modSuffix', width: 140 },
   { key: 'effect', label: '核心效果' },
-  { key: 'source', label: '获取来源', width: 150 },
-  { key: 'note', label: '词条建议', width: 150 },
+  { key: 'suffixRoll', label: '后缀词条', width: 320 },
+  { key: 'source', label: '获取来源', width: 160 },
+  { key: 'note', label: '备注', width: 150 },
 ]
 
 /** 饮食资料只包含食物与饮品 */
