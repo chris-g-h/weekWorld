@@ -8136,7 +8136,7 @@
       "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌武器首选"
+      "note": "电涌模组"
     },
     {
       "id": "mod-62-2",
@@ -8146,7 +8146,7 @@
       "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌武器首选"
+      "note": "电涌模组"
     },
     {
       "id": "mod-62-3",
@@ -8156,17 +8156,7 @@
       "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-4",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "精准",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
+      "note": "电涌模组"
     },
     {
       "id": "mod-62-5",
@@ -8176,207 +8166,7 @@
       "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-6",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "月兆",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-7",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "月兆异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-8",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "月守",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-9",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "月守异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-10",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "御空",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-11",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "御空异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-12",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "坠星",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-13",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "坠星异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-14",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "盈律",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-15",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "盈律异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-16",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "虚实",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-17",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "虚实异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-18",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "蛮荒",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-19",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "蛮荒异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-20",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "幻境",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-21",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "幻境异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-22",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "抗争",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-23",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "共振",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-24",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "共振异能",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-25",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "灼烧",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
+      "note": "电涌模组"
     },
     {
       "id": "mod-62-26",
@@ -8386,77 +8176,7 @@
       "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-27",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "冰霜漩涡",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-28",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "猎人标记",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-29",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "重装阵地",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-30",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "不稳定爆弹",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-31",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "快枪手",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-32",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "弹射",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
-    },
-    {
-      "id": "mod-62-33",
-      "slot": "武器",
-      "name": "瞬态过载",
-      "suffix": "碎弹",
-      "effect": "电涌异常持续时间 -60%，电涌伤害 +20%",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌武器首选"
+      "note": "电涌模组"
     },
     {
       "id": "mod-63-1",
@@ -8466,7 +8186,7 @@
       "effect": "提升电涌伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌过渡"
+      "note": "电涌模组"
     },
     {
       "id": "mod-63-2",
@@ -8476,7 +8196,7 @@
       "effect": "提升电涌伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌过渡"
+      "note": "电涌模组"
     },
     {
       "id": "mod-63-3",
@@ -8486,17 +8206,7 @@
       "effect": "提升电涌伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-4",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "精准",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
+      "note": "电涌模组"
     },
     {
       "id": "mod-63-5",
@@ -8506,207 +8216,7 @@
       "effect": "提升电涌伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-6",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "月兆",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-7",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "月兆异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-8",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "月守",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-9",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "月守异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-10",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "御空",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-11",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "御空异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-12",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "坠星",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-13",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "坠星异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-14",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "盈律",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-15",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "盈律异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-16",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "虚实",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-17",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "虚实异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-18",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "蛮荒",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-19",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "蛮荒异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-20",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "幻境",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-21",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "幻境异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-22",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "抗争",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-23",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "共振",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-24",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "共振异能",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-25",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "灼烧",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
+      "note": "电涌模组"
     },
     {
       "id": "mod-63-26",
@@ -8716,77 +8226,7 @@
       "effect": "提升电涌伤害（紫 / 金品质数值不同）",
       "suffixRoll": "",
       "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-27",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "冰霜漩涡",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-28",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "猎人标记",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-29",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "重装阵地",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-30",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "不稳定爆弹",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-31",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "快枪手",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-32",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "弹射",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
-    },
-    {
-      "id": "mod-63-33",
-      "slot": "武器",
-      "name": "高频电涌",
-      "suffix": "碎弹",
-      "effect": "提升电涌伤害（紫 / 金品质数值不同）",
-      "suffixRoll": "",
-      "source": "",
-      "note": "电涌过渡"
+      "note": "电涌模组"
     },
     {
       "id": "mod-64-1",
@@ -8796,7 +8236,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-64-2",
@@ -8806,7 +8246,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-64-3",
@@ -8816,17 +8256,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-4",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "精准",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-64-5",
@@ -8836,207 +8266,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-6",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-7",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-8",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-9",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-10",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-11",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-12",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-13",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-14",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-15",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-16",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-17",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-18",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-19",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-20",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-21",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-22",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-23",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-24",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-25",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-64-26",
@@ -9046,77 +8276,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-27",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-28",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-29",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-30",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-31",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-32",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-64-33",
-      "slot": "武器",
-      "name": "电涌蔓延",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-65-1",
@@ -9126,7 +8286,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-65-2",
@@ -9136,7 +8296,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-65-3",
@@ -9146,17 +8306,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-4",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "精准",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-65-5",
@@ -9166,207 +8316,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-6",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-7",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-8",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-9",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-10",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-11",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-12",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-13",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-14",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-15",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-16",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-17",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-18",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-19",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-20",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-21",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-22",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-23",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-24",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-25",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-65-26",
@@ -9376,77 +8326,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-27",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-28",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-29",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-30",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-31",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-32",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-65-33",
-      "slot": "武器",
-      "name": "增幅电涌",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "电涌模组"
     },
     {
       "id": "mod-66-1",
@@ -9456,7 +8336,7 @@
       "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
       "suffixRoll": "",
       "source": "",
-      "note": "灼烧武器"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-66-2",
@@ -9466,7 +8346,7 @@
       "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
       "suffixRoll": "",
       "source": "",
-      "note": "灼烧武器"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-66-3",
@@ -9476,17 +8356,7 @@
       "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
       "suffixRoll": "",
       "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-4",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "精准",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-66-5",
@@ -9496,197 +8366,7 @@
       "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
       "suffixRoll": "",
       "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-6",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "月兆",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-7",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "月兆异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-8",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "月守",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-9",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "月守异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-10",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "御空",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-11",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "御空异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-12",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "坠星",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-13",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "坠星异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-14",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "盈律",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-15",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "盈律异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-16",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "虚实",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-17",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "虚实异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-18",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "蛮荒",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-19",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "蛮荒异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-20",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "幻境",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-21",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "幻境异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-22",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "抗争",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-23",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "共振",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-24",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "共振异能",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-66-25",
@@ -9696,87 +8376,7 @@
       "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
       "suffixRoll": "",
       "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-26",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "电涌",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-27",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "冰霜漩涡",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-28",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "猎人标记",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-29",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "重装阵地",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-30",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "不稳定爆弹",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-31",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "快枪手",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-32",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "弹射",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
-    },
-    {
-      "id": "mod-66-33",
-      "slot": "武器",
-      "name": "火焰共鸣",
-      "suffix": "碎弹",
-      "effect": "提升灼烧与炽能伤害，异能后缀数值更高",
-      "suffixRoll": "",
-      "source": "",
-      "note": "灼烧武器"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-67-1",
@@ -9786,7 +8386,7 @@
       "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
       "suffixRoll": "",
       "source": "",
-      "note": "要爆炸了常用"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-67-2",
@@ -9796,7 +8396,7 @@
       "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
       "suffixRoll": "",
       "source": "",
-      "note": "要爆炸了常用"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-67-3",
@@ -9806,17 +8406,7 @@
       "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
       "suffixRoll": "",
       "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-4",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "精准",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-67-5",
@@ -9826,197 +8416,7 @@
       "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
       "suffixRoll": "",
       "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-6",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "月兆",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-7",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "月兆异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-8",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "月守",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-9",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "月守异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-10",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "御空",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-11",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "御空异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-12",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "坠星",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-13",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "坠星异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-14",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "盈律",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-15",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "盈律异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-16",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "虚实",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-17",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "虚实异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-18",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "蛮荒",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-19",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "蛮荒异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-20",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "幻境",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-21",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "幻境异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-22",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "抗争",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-23",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "共振",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-24",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "共振异能",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-67-25",
@@ -10026,87 +8426,7 @@
       "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
       "suffixRoll": "",
       "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-26",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "电涌",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-27",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "冰霜漩涡",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-28",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "猎人标记",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-29",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "重装阵地",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-30",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "不稳定爆弹",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-31",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "快枪手",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-32",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "弹射",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
-    },
-    {
-      "id": "mod-67-33",
-      "slot": "武器",
-      "name": "烈火燎原",
-      "suffix": "碎弹",
-      "effect": "触发灼烧时有 25% 概率额外叠加一层灼烧",
-      "suffixRoll": "",
-      "source": "",
-      "note": "要爆炸了常用"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-68-1",
@@ -10116,7 +8436,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-68-2",
@@ -10126,7 +8446,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-68-3",
@@ -10136,17 +8456,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-4",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "精准",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-68-5",
@@ -10156,197 +8466,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-6",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-7",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-8",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-9",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-10",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-11",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-12",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-13",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-14",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-15",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-16",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-17",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-18",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-19",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-20",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-21",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-22",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-23",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-24",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-68-25",
@@ -10356,87 +8476,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-26",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-27",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-28",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-29",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-30",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-31",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-32",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-68-33",
-      "slot": "武器",
-      "name": "余烬",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-69-1",
@@ -10446,7 +8486,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-69-2",
@@ -10456,7 +8496,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-69-3",
@@ -10466,17 +8506,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-4",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "精准",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-69-5",
@@ -10486,197 +8516,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-6",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-7",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-8",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-9",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-10",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-11",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-12",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-13",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-14",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-15",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-16",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-17",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-18",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-19",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-20",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-21",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-22",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-23",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-24",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-69-25",
@@ -10686,87 +8526,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-26",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-27",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "冰霜漩涡",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-28",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-29",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-30",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-31",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-32",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-69-33",
-      "slot": "武器",
-      "name": "火焰守护",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "灼烧模组"
     },
     {
       "id": "mod-70-1",
@@ -11766,7 +9526,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "冰霜模组"
     },
     {
       "id": "mod-73-2",
@@ -11776,7 +9536,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
+      "note": "冰霜模组"
     },
     {
       "id": "mod-73-3",
@@ -11786,17 +9546,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-4",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "精准",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "冰霜模组"
     },
     {
       "id": "mod-73-5",
@@ -11806,217 +9556,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-6",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "月兆",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-7",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "月兆异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-8",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "月守",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-9",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "月守异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-10",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "御空",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（空中命中额外 +3.0%）；暴击伤害 +15.0%（空中命中额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-11",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "御空异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-12",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "坠星",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（对站位更低的敌人额外 +3.0%，5 米内最大）；暴击伤害 +15.0%（对站位更低的敌人额外 +7.5%）；对所有怪物伤害 +7.5%；最大生命值 +2.4%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-13",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "坠星异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-14",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "盈律",
-      "effect": "",
-      "suffixRoll": "枪械伤害 +6.0%（生命值≥70% 额外 +6.0%）；暴击伤害 +15.0%（生命值≥70% 额外 +15.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-15",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "盈律异能",
-      "effect": "",
-      "suffixRoll": "元素伤害 +8.0%（生命值≥70% 额外 +8.0%）；异常伤害 +6.0%（生命值≥70% 额外 +6.0%）；最大生命值 +6.0%；对所有怪物伤害 +3.0%",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-16",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "虚实",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-17",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "虚实异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-18",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "蛮荒",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-19",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "蛮荒异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-20",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "幻境",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-21",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "幻境异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-22",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "抗争",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-23",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "共振",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-24",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "共振异能",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-25",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "灼烧",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-26",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "电涌",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "冰霜模组"
     },
     {
       "id": "mod-73-27",
@@ -12026,67 +9566,7 @@
       "effect": "",
       "suffixRoll": "",
       "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-28",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "猎人标记",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-29",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "重装阵地",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-30",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "不稳定爆弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-31",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "快枪手",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-32",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "弹射",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
-    },
-    {
-      "id": "mod-73-33",
-      "slot": "武器",
-      "name": "冰霜守护",
-      "suffix": "碎弹",
-      "effect": "",
-      "suffixRoll": "",
-      "source": "",
-      "note": "具体数值待补"
+      "note": "冰霜模组"
     },
     {
       "id": "mod-74-1",
@@ -17037,6 +14517,141 @@
       "suffixRoll": "",
       "source": "",
       "note": "副武器打标记"
+    },
+    {
+      "id": "mod-wnew-1",
+      "slot": "武器",
+      "name": "冰霜碎裂",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-2",
+      "slot": "武器",
+      "name": "冰霜碎裂",
+      "suffix": "异能",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-3",
+      "slot": "武器",
+      "name": "冰霜碎裂",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-4",
+      "slot": "武器",
+      "name": "冰霜碎裂",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-5",
+      "slot": "武器",
+      "name": "冰霜碎裂",
+      "suffix": "冰霜漩涡",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-6",
+      "slot": "武器",
+      "name": "冰霜急冻",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-7",
+      "slot": "武器",
+      "name": "冰霜急冻",
+      "suffix": "异能",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-8",
+      "slot": "武器",
+      "name": "冰霜急冻",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-9",
+      "slot": "武器",
+      "name": "冰霜急冻",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-10",
+      "slot": "武器",
+      "name": "冰霜急冻",
+      "suffix": "冰霜漩涡",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-11",
+      "slot": "武器",
+      "name": "冰核激化",
+      "suffix": "生存",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-12",
+      "slot": "武器",
+      "name": "冰核激化",
+      "suffix": "异能",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-13",
+      "slot": "武器",
+      "name": "冰核激化",
+      "suffix": "暴烈",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-14",
+      "slot": "武器",
+      "name": "冰核激化",
+      "suffix": "通用",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
+    },
+    {
+      "id": "mod-wnew-15",
+      "slot": "武器",
+      "name": "冰核激化",
+      "suffix": "冰霜漩涡",
+      "effect": "",
+      "source": "",
+      "note": "冰霜模组"
     }
   ]
 }

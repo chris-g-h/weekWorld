@@ -54,6 +54,11 @@ export const MOD_KEYWORDS = [
   '碎弹',
 ]
 
+/** 关键词的模糊匹配别名：备注里常写成「冰霜模组」，用别名也能命中 */
+export const MOD_KEYWORD_ALIASES = {
+  冰霜漩涡: ['冰霜'],
+}
+
 /** 饮食资料只包含食物与饮品 */
 export const DIET_CATEGORIES = CATEGORIES.filter((item) => item.key === 'food' || item.key === 'drink')
 

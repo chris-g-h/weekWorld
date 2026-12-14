@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import ConfirmDialog from '../components/ConfirmDialog.jsx'
 import Modal from '../components/Modal.jsx'
-import { MOD_COLUMNS, MOD_KEYWORDS } from '../constants.js'
+import { MOD_COLUMNS, MOD_KEYWORD_ALIASES, MOD_KEYWORDS } from '../constants.js'
 import { useDb } from '../store.jsx'
 
 const EMPTY_FORM = {
@@ -51,7 +51,8 @@ export default function Mods() {
       if (filters.suffix && row.suffix !== filters.suffix) return false
       if (filters.slot === '武器' && tag) {
         const text = `${row.name || ''}${row.effect || ''}${row.note || ''}`
-        if (!text.includes(tag)) return false
+        const terms = [tag, ...(MOD_KEYWORD_ALIASES[tag] || [])]
+        if (!terms.some((term) => text.includes(term))) return false
       }
       if (!kw) return true
       return MOD_COLUMNS.some((col) => String(row[col.key] || '').toLowerCase().includes(kw))
