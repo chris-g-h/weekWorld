@@ -56,13 +56,14 @@ python publish.py --api      # 走 GitHub REST API 上传，需要 GITHUB_TOKEN 
 - 脚本只用标准库，Python 3.8+ 即可运行
 - 局限和页面按钮一样：必须跑在持有凭据的那台机器上
 
-## 四个菜单
+## 五个菜单
 
 | 菜单 | 说明 |
 | --- | --- |
 | 武器资料 | 表格列：武器、枪支种类、枪支属性、食物1、食物2、饮品1、饮品2。右上角「新增」弹出七个下拉菜单的表单，其中食物1/食物2 共用同一份食物清单、饮品1/饮品2 共用同一份饮品清单；点击表格里的食物/饮品名称会跳到饮食资料并自动筛选；支持按种类/属性/食物/饮品筛选、搜索、编辑、删除 |
 | 饮食资料 | 食物、饮品两类明细数据（分类、名称、效果、稀缺材料），支持按分类和效果筛选、搜索、新增、编辑、删除 |
-| 下拉数据 | 维护上面所有下拉菜单的可选项，额外显示每个选项被多少条武器资料引用，删除有引用的选项会提示；支持勾选多条（含表头全选当前筛选结果）后批量删除 |
+| 模组资料 | 表格列：部位、模组名称、后缀、核心效果、获取来源、词条建议。覆盖通用、头盔、上衣、裤子、鞋子、手套、面罩、主武器、副武器；支持按部位/后缀筛选、搜索、新增、编辑、删除 |
+| 下拉数据 | 维护上面所有下拉菜单的可选项，额外显示每个选项被多少条武器或模组资料引用，删除有引用的选项会提示；支持勾选多条（含表头全选当前筛选结果）后批量删除 |
 | 系统设置 | 显示各表记录数，「导出并发布」一键写回 db.json 并提交推送到双远端（触发 Pages 部署），「导出 JSON」仅下载备份，「刷新」重新从服务端读取数据 |
 
 ## 数据结构（db.json）
@@ -71,17 +72,20 @@ python publish.py --api      # 走 GitHub REST API 上传，需要 GITHUB_TOKEN 
 {
   "options": [{ "id": "opt-w-1", "category": "weapon", "name": "大白鲨" }],
   "weapons": [{ "id": "wpn-1", "weapon": "大白鲨", "weaponType": "手枪", "weaponAttr": "不稳定爆弹", "food1": "畸变带骨香肠", "food2": "", "drink1": "星尘能量饮料", "drink2": "" }],
-  "diets":   [{ "id": "diet-1", "category": "food", "name": "畸变带骨香肠", "effect": "BOSS伤害提高", "materials": "变异羊肚菌、牛奶", "note": "" }]
+  "diets":   [{ "id": "diet-1", "category": "food", "name": "畸变带骨香肠", "effect": "BOSS伤害提高", "materials": "变异羊肚菌、牛奶", "note": "" }],
+  "mods":    [{ "id": "mod-1", "slot": "全部位", "name": "生命强化", "suffix": "普通", "effect": "生命值上限 +12%", "source": "各收容井 / 拟态商店", "note": "全部位通用，生存位首选" }]
 }
 ```
 
-- `category` 取值：`weapon`（武器）/ `weaponType`（枪支种类）/ `weaponAttr`（枪支属性）/ `food`（食物）/ `drink`（饮品）
+- `category` 取值：`weapon`（武器）/ `weaponType`（枪支种类）/ `weaponAttr`（枪支属性）/ `food`（食物）/ `drink`（饮品）/ `modSlot`（模组部位）/ `modSuffix`（模组后缀）
 - `weapons` 里存的是选项名称（字符串），和 `options` 的 `name` 对应；`food1`、`food2` 都从 `food` 里选，`drink1`、`drink2` 都从 `drink` 里选
+- `mods` 的 `slot`、`suffix` 同样存选项名称，分别对应 `options` 里的 `modSlot`、`modSuffix`
 
 ## 批量导入
 
 - `node scripts/seed-weapons.mjs` 按脚本内的清单重建武器、枪支种类、枪支属性三类下拉选项和全部武器记录
 - `node scripts/seed-diets.mjs` 按脚本内的清单重建食物、饮品两类下拉选项和全部饮食资料
+- `node scripts/seed-mods.mjs` 按脚本内的清单重建模组部位、模组后缀两类下拉选项和全部模组资料
 
 两个脚本互不影响，改完清单重跑即可。
 

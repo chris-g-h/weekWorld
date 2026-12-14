@@ -419,6 +419,11 @@ textarea.input {
   color: #1f2942;
 }
 
+/* 模组资料的列较多，给效果列更多空间 */
+.table.mods-table {
+  min-width: 1080px;
+}
+
 .cell-note {
   color: #5c6780;
   line-height: 1.6;
@@ -515,6 +520,16 @@ textarea.input {
 .badge.drink {
   background: #e6f7f3;
   color: #10836c;
+}
+
+.badge.modSlot {
+  background: #f0f7ee;
+  color: #4a7a3c;
+}
+
+.badge.modSuffix {
+  background: #fdf1f5;
+  color: #a84a6c;
 }
 
 /* ---------- 提示条 ---------- */

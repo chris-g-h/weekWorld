@@ -26,14 +26,6 @@ export default function Settings() {
 
   const isServer = mode !== 'static'
 
-  function collect() {
-    return {
-      weapons: db.weapons,
-      diets: db.diets,
-      options: db.options,
-    }
-  }
-
   async function exportJson() {
     setExporting(true)
     setTip('')
@@ -93,6 +85,7 @@ export default function Settings() {
   const stats = [
     { label: '武器记录', value: db.weapons.length },
     { label: '饮食记录', value: db.diets.length },
+    { label: '模组记录', value: db.mods.length },
     { label: '下拉选项', value: db.options.length },
     { label: '选项分类', value: new Set(db.options.map((item) => item.category)).size },
   ]

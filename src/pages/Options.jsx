@@ -23,9 +23,12 @@ export default function Options() {
   const [bulkDeleting, setBulkDeleting] = useState(false)
   const headCheckbox = useRef(null)
 
+  // 统计某个选项在武器资料、模组资料里被引用的条数
   const usageOf = (option) => {
     const slots = CATEGORY_SLOTS[option.category] || [option.category]
-    return db.weapons.filter((row) => slots.some((slot) => row[slot] === option.name)).length
+    const countIn = (list) =>
+      (list || []).filter((row) => slots.some((slot) => row[slot] === option.name)).length
+    return countIn(db.weapons) + countIn(db.mods)
   }
 
   const rows = useMemo(() => {
@@ -59,14 +62,11 @@ export default function Options() {
   const bulkMessage = useMemo(() => {
     const targets = db.options.filter((option) => selected.has(option.id))
     if (targets.length === 0) return ''
-    const used = targets.filter((option) => {
-      const slots = CATEGORY_SLOTS[option.category] || [option.category]
-      return db.weapons.some((row) => slots.some((slot) => row[slot] === option.name))
-    }).length
+    const used = targets.filter((option) => usageOf(option) > 0).length
     return used > 0
-      ? `将删除 ${targets.length} 个选项，其中 ${used} 个已被武器资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
+      ? `将删除 ${targets.length} 个选项，其中 ${used} 个已被武器资料或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
       : `确定删除选中的 ${targets.length} 个选项吗？删除后不可恢复。`
-  }, [db.options, db.weapons, selected])
+  }, [db.options, db.weapons, db.mods, selected])
 
   function toggleRow(id) {
     setSelected((prev) => {
@@ -157,7 +157,7 @@ export default function Options() {
 
   const deleteMessage = pendingDelete
     ? usageOf(pendingDelete) > 0
-      ? `「${pendingDelete.name}」已被 ${usageOf(pendingDelete)} 条武器资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
+      ? `「${pendingDelete.name}」已被 ${usageOf(pendingDelete)} 条武器或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
       : `确定删除「${pendingDelete.name}」吗？删除后不可恢复。`
     : ''
 

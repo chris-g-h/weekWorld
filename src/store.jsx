@@ -4,7 +4,7 @@ import { api } from './api.js'
 const DbContext = createContext(null)
 
 export function DbProvider({ children }) {
-  const [db, setDb] = useState({ weapons: [], diets: [], options: [] })
+  const [db, setDb] = useState({ weapons: [], diets: [], options: [], mods: [] })
   const [mode, setMode] = useState('server')
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -24,6 +24,7 @@ export function DbProvider({ children }) {
         weapons: data.weapons || [],
         diets: data.diets || [],
         options: data.options || [],
+        mods: data.mods || [],
       })
       setMode(api.getMode())
       setError('')

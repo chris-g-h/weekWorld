@@ -3,9 +3,9 @@ import path from 'node:path'
 import { publishDb } from './publish.mjs'
 
 /** 允许操作的数据集合 */
-const COLLECTIONS = new Set(['weapons', 'diets', 'options'])
+const COLLECTIONS = new Set(['weapons', 'diets', 'options', 'mods'])
 
-const EMPTY_DB = () => ({ weapons: [], diets: [], options: [] })
+const EMPTY_DB = () => ({ weapons: [], diets: [], options: [], mods: [] })
 
 /** 读取 db.json，缺失或损坏时返回空结构 */
 export function readDb(dbPath) {
@@ -17,6 +17,7 @@ export function readDb(dbPath) {
       weapons: Array.isArray(data.weapons) ? data.weapons : [],
       diets: Array.isArray(data.diets) ? data.diets : [],
       options: Array.isArray(data.options) ? data.options : [],
+      mods: Array.isArray(data.mods) ? data.mods : [],
     }
   } catch (err) {
     if (err.code === 'ENOENT') return EMPTY_DB()
@@ -118,6 +119,7 @@ export function createApiHandler(dbPath) {
             weapons: Array.isArray(data.weapons) ? data.weapons : [],
             diets: Array.isArray(data.diets) ? data.diets : [],
             options: Array.isArray(data.options) ? data.options : [],
+            mods: Array.isArray(data.mods) ? data.mods : [],
           },
           write: writeDb,
         })
