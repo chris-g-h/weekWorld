@@ -76,6 +76,8 @@ const MODS = [
   ['头盔', '异常专家', '射程 -25%，射速 +10%，异常伤害 +20%', '收容井·阿尔法', '近中距离异常流'],
   ['头盔', '精准打击', '命中弱点部位后弱点伤害 +12%，持续 3 秒，可叠 3 层', '收容井·阿尔法', '弱点流'],
   ['头盔', '先手优势', '换弹后 2 秒内暴击率 +10%、暴击伤害 +20%', '收容井·阿尔法', '暴击流'],
+  ['头盔', '武器交响', '切换武器后，射速 +10%，枪械伤害 +25%，每秒衰减 10%，最多衰减 60%', '', ''],
+  ['头盔', '速掷急袭', '使用投掷物后，射速 +15%，持续 8 秒，并为上个手持物装填 50% 弹匣（12 秒触发一次）', '', ''],
 
   // ---------- 上身 ----------
   ['上身', '异常免疫', '生命低于 60% 时驱散身上的负面异常，冷却 15 秒', '收容井·西塔', '生存'],
@@ -194,9 +196,25 @@ const suffixOptions = SUFFIXES.map((name, index) => ({
 db.options = [...keptOptions, ...slotOptions, ...suffixOptions]
 
 // 模组 × 后缀 全排列：先按部位排，再按模组名排，同一模组下按后缀清单顺序
+// 头盔只保留这 11 种后缀（其余组合游戏里不存在）
+const HEADGEAR_SUFFIXES = [
+  '生存',
+  '异能',
+  '暴烈',
+  '精准',
+  '通用',
+  '月兆',
+  '月兆异能',
+  '月守',
+  '月守异能',
+  '盈律',
+  '盈律异能',
+]
+
 const mods = []
 MODS.forEach(([slot, name, effect, source, note], modIndex) => {
   SUFFIXES.forEach((suffix, suffixIndex) => {
+    if (slot === '头盔' && !HEADGEAR_SUFFIXES.includes(suffix)) return
     mods.push({
       id: `mod-${modIndex + 1}-${suffixIndex + 1}`,
       slot,
