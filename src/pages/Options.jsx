@@ -4,7 +4,10 @@ import Modal from '../components/Modal.jsx'
 import { CATEGORIES, CATEGORY_SLOTS, labelOf } from '../constants.js'
 import { useDb } from '../store.jsx'
 
-const EMPTY_FORM = { category: 'weapon', name: '', alsoDiet: true }
+const EMPTY_FORM = { category: 'weapon', name: '', effect: '', materials: '' }
+
+// 食物 / 饮品这两类选项会同时维护一条饮食资料
+const DIET_KEYS = ['food', 'drink']
 
 export default function Options() {
   const { db, createItem, updateItem, removeItem, removeMany } = useDb()
@@ -63,9 +66,11 @@ export default function Options() {
     const targets = db.options.filter((option) => selected.has(option.id))
     if (targets.length === 0) return ''
     const used = targets.filter((option) => usageOf(option) > 0).length
+    const dietCount = targets.filter((option) => DIET_KEYS.includes(option.category)).length
+    const dietNote = dietCount > 0 ? `，其中 ${dietCount} 个食物 / 饮品在饮食资料里的记录也会一起删除` : ''
     return used > 0
-      ? `将删除 ${targets.length} 个选项，其中 ${used} 个已被武器资料或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
-      : `确定删除选中的 ${targets.length} 个选项吗？删除后不可恢复。`
+      ? `将删除 ${targets.length} 个选项${dietNote}，其中 ${used} 个已被武器资料或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
+      : `确定删除选中的 ${targets.length} 个选项${dietNote}吗？删除后不可恢复。`
   }, [db.options, db.weapons, db.mods, selected])
 
   function toggleRow(id) {
@@ -90,6 +95,18 @@ export default function Options() {
     const ids = [...selected]
     if (ids.length === 0) return
     setBulkDeleting(true)
+    // 食物 / 饮品选项被删除时，连带删掉它们在饮食资料里的记录
+    const dietTargets = db.options.filter(
+      (option) => ids.includes(option.id) && DIET_KEYS.includes(option.category)
+    )
+    for (const option of dietTargets) {
+      const linked = db.diets.filter(
+        (row) => row.category === option.category && row.name === option.name
+      )
+      for (const row of linked) {
+        await removeItem('diets', row.id)
+      }
+    }
     const ok = await removeMany('options', ids)
     setBulkDeleting(false)
     if (ok) {
@@ -105,7 +122,15 @@ export default function Options() {
   }
 
   function openEdit(option) {
-    setForm({ category: option.category || 'weapon', name: option.name || '', alsoDiet: false })
+    const diet = DIET_KEYS.includes(option.category)
+      ? db.diets.find((row) => row.category === option.category && row.name === option.name)
+      : null
+    setForm({
+      category: option.category || 'weapon',
+      name: option.name || '',
+      effect: diet?.effect || '',
+      materials: diet?.materials || '',
+    })
     setEditingId(option.id)
     setFormError('')
   }
@@ -117,12 +142,18 @@ export default function Options() {
     setFormError('')
   }
 
-  /** 食物 / 饮品改名时，同步饮食资料里的同名记录和武器资料里的 food1~drink2 引用 */
-  async function renameDietReferences(oldName, nextName, category) {
-    const dietRows = db.diets.filter((row) => row.name === oldName && row.category === category)
-    for (const row of dietRows) {
-      await updateItem('diets', row.id, { name: nextName })
+  /** 食物 / 饮品：把效果、稀缺材料写进饮食资料，没有就新建一条 */
+  async function syncDiet(name, effect, materials) {
+    const target = db.diets.find((row) => row.category === form.category && row.name === name)
+    if (target) {
+      await updateItem('diets', target.id, { name, effect, materials })
+    } else {
+      await createItem('diets', { category: form.category, name, effect, materials })
     }
+  }
+
+  /** 食物 / 饮品改名时，同步武器资料里 food1~drink2 的引用 */
+  async function renameWeaponReferences(oldName, nextName, category) {
     const fields = category === 'food' ? ['food1', 'food2'] : ['drink1', 'drink2']
     const weaponRows = db.weapons.filter((row) => fields.some((field) => row[field] === oldName))
     for (const row of weaponRows) {
@@ -159,17 +190,24 @@ export default function Options() {
       ? await updateItem('options', editingId, payload)
       : await createItem('options', payload)
     if (ok) {
-      const isDietOption = form.category === 'food' || form.category === 'drink'
-      // 新增食物 / 饮品：顺手在饮食资料里建一条同名记录，作用与材料留空待填
-      if (!editingId && isDietOption && form.alsoDiet) {
-        const exists = db.diets.some((row) => row.name === name && row.category === form.category)
-        if (!exists) {
-          await createItem('diets', { category: form.category, name, effect: '', materials: '' })
+      const isDietOption = DIET_KEYS.includes(form.category)
+      if (isDietOption) {
+        // 食物 / 饮品：效果与稀缺材料直接写进饮食资料（原名有记录则覆盖，改名则一起改）
+        const effect = (form.effect || '').trim()
+        const materials = (form.materials || '').trim()
+        if (editingId && previous && previous.name !== name) {
+          const oldDiet = db.diets.find(
+            (row) => row.category === form.category && row.name === previous.name
+          )
+          if (oldDiet) {
+            await updateItem('diets', oldDiet.id, { name, effect, materials })
+          } else {
+            await createItem('diets', { category: form.category, name, effect, materials })
+          }
+          await renameWeaponReferences(previous.name, name, form.category)
+        } else {
+          await syncDiet(name, effect, materials)
         }
-      }
-      // 改名：饮食资料和武器资料里按名字引用的地方一起改掉，避免变成孤儿数据
-      if (editingId && isDietOption && previous && previous.name !== name) {
-        await renameDietReferences(previous.name, name, form.category)
       }
     }
     setSaving(false)
@@ -182,15 +220,26 @@ export default function Options() {
   async function confirmDelete() {
     if (!pendingDelete) return
     setDeleting(true)
-    const ok = await removeItem('options', pendingDelete.id)
+    let ok = true
+    if (DIET_KEYS.includes(pendingDelete.category)) {
+      const linked = db.diets.filter(
+        (row) => row.category === pendingDelete.category && row.name === pendingDelete.name
+      )
+      for (const row of linked) {
+        ok = (await removeItem('diets', row.id)) && ok
+      }
+    }
+    ok = (await removeItem('options', pendingDelete.id)) && ok
     setDeleting(false)
     if (ok) setPendingDelete(null)
   }
 
   const deleteMessage = pendingDelete
-    ? usageOf(pendingDelete) > 0
-      ? `「${pendingDelete.name}」已被 ${usageOf(pendingDelete)} 条武器或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
-      : `确定删除「${pendingDelete.name}」吗？删除后不可恢复。`
+    ? DIET_KEYS.includes(pendingDelete.category)
+      ? `确定删除${labelOf(pendingDelete.category)}「${pendingDelete.name}」吗？它在饮食资料里的效果与稀缺材料会一起删除，不可恢复。`
+      : usageOf(pendingDelete) > 0
+        ? `「${pendingDelete.name}」已被 ${usageOf(pendingDelete)} 条武器或模组资料引用，删除后这些记录对应位置会变成空值。确定继续吗？`
+        : `确定删除「${pendingDelete.name}」吗？删除后不可恢复。`
     : ''
 
   return (
@@ -347,6 +396,7 @@ export default function Options() {
             <select
               className="input"
               value={form?.category ?? 'weapon'}
+              disabled={Boolean(editingId)}
               onChange={(event) => setForm((prev) => ({ ...prev, category: event.target.value }))}
             >
               {CATEGORIES.map((item) => (
@@ -355,29 +405,49 @@ export default function Options() {
                 </option>
               ))}
             </select>
+            {editingId ? <span className="field-hint">归属分类不可修改，如需换类请删除后重建</span> : null}
           </label>
           <label className="field">
             <span className="field-label">
-              选项名称<em>*</em>
+              {form?.category === 'food' ? '食物名称' : form?.category === 'drink' ? '饮品名称' : '选项名称'}
+              <em>*</em>
             </span>
             <input
               className="input"
-              placeholder="例如：破晓步枪"
+              placeholder={
+                form?.category === 'food'
+                  ? '例如：南瓜星空派'
+                  : form?.category === 'drink'
+                    ? '例如：星尘汽水'
+                    : '例如：破晓步枪'
+              }
               value={form?.name ?? ''}
               onChange={(event) => setForm((prev) => ({ ...prev, name: event.target.value }))}
             />
           </label>
-          {formError ? <p className="form-error">{formError}</p> : null}
-          {!editingId && (form?.category === 'food' || form?.category === 'drink') ? (
-            <label className="field-inline">
-              <input
-                type="checkbox"
-                checked={form.alsoDiet !== false}
-                onChange={(event) => setForm((prev) => ({ ...prev, alsoDiet: event.target.checked }))}
-              />
-              <span>同时在「饮食资料」里建一条同名记录，作用与稀缺材料留空待填</span>
-            </label>
+          {form?.category === 'food' || form?.category === 'drink' ? (
+            <>
+              <label className="field">
+                <span className="field-label">效果</span>
+                <input
+                  className="input"
+                  placeholder="例如：饱食度 +40，耐力恢复 +15%"
+                  value={form?.effect ?? ''}
+                  onChange={(event) => setForm((prev) => ({ ...prev, effect: event.target.value }))}
+                />
+              </label>
+              <label className="field">
+                <span className="field-label">稀缺材料</span>
+                <input
+                  className="input"
+                  placeholder="例如：星尘x2、幽光果x3"
+                  value={form?.materials ?? ''}
+                  onChange={(event) => setForm((prev) => ({ ...prev, materials: event.target.value }))}
+                />
+              </label>
+            </>
           ) : null}
+          {formError ? <p className="form-error">{formError}</p> : null}
         </div>
       </Modal>
 
