@@ -1,10 +1,12 @@
 const BASE = '/api'
 const STORAGE_KEY = 'week-world-db'
+const DIRTY_KEY = 'week-world-db-dirty'
 const STATIC_URL = `${import.meta.env.BASE_URL}db.json`
 
 /**
  * server：有 Node 后端（npm run dev / serve），数据写入 db.json
- * static：纯静态托管（GitHub Pages），数据存浏览器 localStorage，可导出 JSON 备份
+ * static：纯静态托管（GitHub Pages），没有后端，改动只能存在浏览器 localStorage，
+ *         只有存在「未导出的本地改动」时才会优先用缓存，否则一律读最新的 db.json
  */
 let mode = 'unknown'
 let cache = null
@@ -20,8 +22,27 @@ const clone = (value) => JSON.parse(JSON.stringify(value))
 function saveCache() {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(cache))
+    window.localStorage.setItem(DIRTY_KEY, '1')
   } catch (err) {
     // 隐私模式或超出配额时忽略，页面仍可继续操作
+  }
+}
+
+/** 静态模式下浏览器里是否有还没导回仓库的改动 */
+export const hasLocalChanges = () => {
+  try {
+    return window.localStorage.getItem(DIRTY_KEY) === '1'
+  } catch (err) {
+    return false
+  }
+}
+
+function readCachedDb() {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY)
+    return raw ? JSON.parse(raw) : null
+  } catch (err) {
+    return null
   }
 }
 
@@ -31,17 +52,23 @@ function nextId(collection) {
 }
 
 async function loadStaticDb() {
-  const saved = window.localStorage.getItem(STORAGE_KEY)
-  if (saved) {
-    try {
-      return JSON.parse(saved)
-    } catch (err) {
-      window.localStorage.removeItem(STORAGE_KEY)
-    }
-  }
+  // 只有存在未导出的本地改动时才用缓存，避免页面一直卡在旧快照上
+  const saved = readCachedDb()
+  if (saved && hasLocalChanges()) return saved
+
   const res = await fetch(STATIC_URL, { cache: 'no-store' })
-  if (!res.ok) throw new Error('读取静态数据失败，请确认 db.json 已随页面一起发布')
-  return res.json()
+  if (!res.ok) {
+    if (saved) return saved
+    throw new Error('读取静态数据失败，请确认 db.json 已随页面一起发布')
+  }
+  const fresh = await res.json()
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(fresh))
+    window.localStorage.removeItem(DIRTY_KEY)
+  } catch (err) {
+    // 存不下就算了，页面照常用内存里的数据
+  }
+  return fresh
 }
 
 async function ensureStatic() {
@@ -138,6 +165,7 @@ export const api = {
   /** 清空本地改动，回到随页面发布的 db.json */
   resetLocal: async () => {
     window.localStorage.removeItem(STORAGE_KEY)
+    window.localStorage.removeItem(DIRTY_KEY)
     cache = null
     return clone(await ensureStatic())
   },

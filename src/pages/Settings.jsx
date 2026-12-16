@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { api } from '../api.js'
+import { api, hasLocalChanges } from '../api.js'
 import { useDb } from '../store.jsx'
 
 function downloadJson(data) {
@@ -25,6 +25,7 @@ export default function Settings() {
   const [logs, setLogs] = useState([])
 
   const isServer = mode !== 'static'
+  const localChanges = mode === 'static' && hasLocalChanges()
 
   async function exportJson() {
     setExporting(true)
@@ -100,6 +101,9 @@ export default function Settings() {
         <div className="banner info">
           <span>
             静态模式（GitHub Pages）：没有 Node 后端，改动只保存在当前浏览器的 localStorage，换设备或清缓存会丢失，改完记得导出 db.json 提交回仓库。
+            {localChanges
+              ? '（当前浏览器里有未导出的改动，页面会优先显示这份本地数据；点「恢复」可丢弃它回到仓库版本）'
+              : '（当前显示的是随页面发布的最新 db.json）'}
           </span>
         </div>
       ) : null}
