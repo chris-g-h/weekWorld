@@ -419,6 +419,17 @@ textarea.input {
   color: #1f2942;
 }
 
+/* 下拉数据里的效果列：可能是一句较长的描述，允许换行但不撑破表格 */
+.cell-effect {
+  display: block;
+  max-width: 360px;
+  color: #4b5670;
+  font-size: 12.5px;
+  line-height: 1.55;
+  white-space: normal;
+  word-break: break-word;
+}
+
 /* 模组资料的列较多，给效果列更多空间 */
 .table.mods-table {
   min-width: 1180px;

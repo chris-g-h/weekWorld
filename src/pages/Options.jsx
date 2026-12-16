@@ -34,14 +34,26 @@ export default function Options() {
     return countIn(db.weapons) + countIn(db.mods)
   }
 
+  // 食物 / 饮品对应的饮食资料，用于在表格里展示效果
+  const dietOf = (option) =>
+    DIET_KEYS.includes(option.category)
+      ? db.diets.find((row) => row.category === option.category && row.name === option.name)
+      : null
+
   const rows = useMemo(() => {
     const kw = keyword.trim().toLowerCase()
     return db.options.filter((option) => {
       if (category && option.category !== category) return false
       if (!kw) return true
-      return String(option.name || '').toLowerCase().includes(kw)
+      const diet = DIET_KEYS.includes(option.category)
+        ? db.diets.find((row) => row.category === option.category && row.name === option.name)
+        : null
+      return (
+        String(option.name || '').toLowerCase().includes(kw) ||
+        String(diet?.effect || '').toLowerCase().includes(kw)
+      )
     })
-  }, [db.options, category, keyword])
+  }, [db.options, db.diets, category, keyword])
 
   const allSelected = rows.length > 0 && rows.every((row) => selected.has(row.id))
   const someSelected = rows.some((row) => selected.has(row.id))
@@ -267,7 +279,7 @@ export default function Options() {
         <div className="toolbar-right">
           <input
             className="input search"
-            placeholder="搜索选项名称…"
+            placeholder="搜索名称、效果…"
             value={keyword}
             onChange={(event) => setKeyword(event.target.value)}
           />
@@ -312,15 +324,16 @@ export default function Options() {
                 />
               </th>
               <th style={{ width: 120 }}>分类</th>
-              <th>名称</th>
-              <th style={{ width: 120 }}>被引用</th>
+              <th style={{ width: 180 }}>名称</th>
+              <th>效果</th>
+              <th style={{ width: 100 }}>被引用</th>
               <th className="col-actions">操作</th>
             </tr>
           </thead>
           <tbody>
             {rows.length === 0 ? (
               <tr>
-                <td className="empty" colSpan={5}>
+                <td className="empty" colSpan={6}>
                   {db.options.length === 0 ? '还没有下拉选项，点击右上角「新增」添加。' : '没有匹配的选项。'}
                 </td>
               </tr>
@@ -328,6 +341,7 @@ export default function Options() {
               rows.map((option) => {
                 const used = usageOf(option)
                 const isSelected = selected.has(option.id)
+                const diet = dietOf(option)
                 return (
                   <tr key={option.id} className={isSelected ? 'row-selected' : undefined}>
                     <td className="col-check">
@@ -343,6 +357,15 @@ export default function Options() {
                     </td>
                     <td>
                       <span className="cell-strong">{option.name}</span>
+                    </td>
+                    <td>
+                      {diet ? (
+                        <span className={diet.effect ? 'cell-effect' : 'muted'}>
+                          {diet.effect || '未填效果'}
+                        </span>
+                      ) : (
+                        <span className="muted">—</span>
+                      )}
                     </td>
                     <td>
                       {used > 0 ? (
