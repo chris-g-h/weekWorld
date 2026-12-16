@@ -4,7 +4,7 @@ import Modal from '../components/Modal.jsx'
 import { CATEGORIES, CATEGORY_SLOTS, labelOf } from '../constants.js'
 import { useDb } from '../store.jsx'
 
-const EMPTY_FORM = { category: 'weapon', name: '' }
+const EMPTY_FORM = { category: 'weapon', name: '', alsoDiet: true }
 
 export default function Options() {
   const { db, createItem, updateItem, removeItem, removeMany } = useDb()
@@ -105,7 +105,7 @@ export default function Options() {
   }
 
   function openEdit(option) {
-    setForm({ category: option.category || 'weapon', name: option.name || '' })
+    setForm({ category: option.category || 'weapon', name: option.name || '', alsoDiet: false })
     setEditingId(option.id)
     setFormError('')
   }
@@ -115,6 +115,23 @@ export default function Options() {
     setForm(null)
     setEditingId(null)
     setFormError('')
+  }
+
+  /** 食物 / 饮品改名时，同步饮食资料里的同名记录和武器资料里的 food1~drink2 引用 */
+  async function renameDietReferences(oldName, nextName, category) {
+    const dietRows = db.diets.filter((row) => row.name === oldName && row.category === category)
+    for (const row of dietRows) {
+      await updateItem('diets', row.id, { name: nextName })
+    }
+    const fields = category === 'food' ? ['food1', 'food2'] : ['drink1', 'drink2']
+    const weaponRows = db.weapons.filter((row) => fields.some((field) => row[field] === oldName))
+    for (const row of weaponRows) {
+      const patch = {}
+      for (const field of fields) {
+        if (row[field] === oldName) patch[field] = nextName
+      }
+      await updateItem('weapons', row.id, patch)
+    }
   }
 
   async function submit() {
@@ -137,9 +154,24 @@ export default function Options() {
     setSaving(true)
     setFormError('')
     const payload = { category: form.category, name }
+    const previous = editingId ? db.options.find((option) => option.id === editingId) : null
     const ok = editingId
       ? await updateItem('options', editingId, payload)
       : await createItem('options', payload)
+    if (ok) {
+      const isDietOption = form.category === 'food' || form.category === 'drink'
+      // 新增食物 / 饮品：顺手在饮食资料里建一条同名记录，作用与材料留空待填
+      if (!editingId && isDietOption && form.alsoDiet) {
+        const exists = db.diets.some((row) => row.name === name && row.category === form.category)
+        if (!exists) {
+          await createItem('diets', { category: form.category, name, effect: '', materials: '' })
+        }
+      }
+      // 改名：饮食资料和武器资料里按名字引用的地方一起改掉，避免变成孤儿数据
+      if (editingId && isDietOption && previous && previous.name !== name) {
+        await renameDietReferences(previous.name, name, form.category)
+      }
+    }
     setSaving(false)
     if (ok) {
       setForm(null)
@@ -336,6 +368,16 @@ export default function Options() {
             />
           </label>
           {formError ? <p className="form-error">{formError}</p> : null}
+          {!editingId && (form?.category === 'food' || form?.category === 'drink') ? (
+            <label className="field-inline">
+              <input
+                type="checkbox"
+                checked={form.alsoDiet !== false}
+                onChange={(event) => setForm((prev) => ({ ...prev, alsoDiet: event.target.checked }))}
+              />
+              <span>同时在「饮食资料」里建一条同名记录，作用与稀缺材料留空待填</span>
+            </label>
+          ) : null}
         </div>
       </Modal>
 

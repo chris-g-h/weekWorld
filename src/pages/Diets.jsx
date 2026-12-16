@@ -62,6 +62,17 @@ export default function Diets() {
     setFormError('')
   }
 
+  /** 从武器资料点过来但这条饮食还没有资料时，直接用带过来的名字开新建表单 */
+  function createFromQuery() {
+    setForm({
+      ...EMPTY_FORM,
+      category: qCategory || 'food',
+      name: qName,
+    })
+    setEditingId(null)
+    setFormError('')
+  }
+
   function openEdit(row) {
     setForm({
       category: row.category || 'food',
@@ -177,6 +188,17 @@ export default function Diets() {
           </button>
         </div>
       </div>
+
+      {qName && rows.length === 0 ? (
+        <div className="banner info">
+          <span>
+            「{qName}」还没有饮食资料，可以现在补一条，作用与稀缺材料直接填在这个表单里。
+          </span>
+          <button type="button" className="btn primary btn-sm" onClick={createFromQuery}>
+            新建「{qName}」
+          </button>
+        </div>
+      ) : null}
 
       <div className="table-wrap">
         <table className="table">

@@ -373,6 +373,13 @@
       "effect": "元素伤害提高",
       "materials": "变异藏红花 ｜ 变异芦荟 ｜ 变异黄莲花、仙人掌 ｜ 雪茸、冰块",
       "note": ""
+    },
+    {
+      "category": "food",
+      "name": "南瓜星空派",
+      "effect": "处于饱食状态时，提升暴击伤害",
+      "materials": "变异玉米、牛奶、卷心菜、南瓜",
+      "id": "mxpwvq9icr8wu"
     }
   ],
   "options": [
